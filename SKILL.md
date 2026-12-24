@@ -40,9 +40,9 @@ Buku Pabrik baru benar-benar lengkap setelah diisi dengan data dari pabrik (hasi
 
 ## Status per 2026-12-24
 
-**Lengkap (bab, kunci, ujian):** PRE1-PRE3 (5 bab), C01-C12, OPS1-OPS4, FAM1, AIM1-AIM4 (10 bab), ENT1-ENT4 (8 bab), FIN1-FIN2 (8 bab).
+**Lengkap (bab, kunci, ujian):** PRE1-PRE3 (5 bab), C01-C12, OPS1-OPS4, FAM1, AIM1-AIM4 (10 bab), ENT1-ENT4 (8 bab), FIN1-FIN4 (8 bab).
 
-**Belum ditulis:** FIN3-FIN4, MKT1-MKT4, TEC1-TEC4, HRO1-HRO4, CST1-CST4 (18 matkul, masing-masing 8 bab, kunci, ujian) dan buku panduan CAP.
+**Belum ditulis:** MKT1-MKT4, TEC1-TEC4, HRO1-HRO4, CST1-CST4 (16 matkul, masing-masing 8 bab, kunci, ujian) dan buku panduan CAP.
 
 **Lain-lain:** `03-buku-pabrik/` sudah ada sebagai draf; isinya menunggu wawancara dan pengamatan di pabrik.
 
@@ -87,3 +87,4 @@ Saat pembaca mengirim jawaban: nilai dengan kunci dan rubrik, tunjukkan langkah 
 - ENT4 (bab, kunci, ujian) belum dibaca ulang utuh dan PDF-nya belum dibangun; hitungan utamanya dicek dengan Python, tidak semuanya. Bab diperpanjang bertahap, jadi periksa pengulangan dan urutan subbab. Panjang bab sekitar 5.500-5.800 menurut `wc -w`, di bawah target 6.000-8.000 kata.
 - FIN1 ditulis dan direview oleh subagent; hitungan dicek dengan Python (tidak setiap angka kecil), teks belum dibaca orang, PDF belum dibangun. Fakta kasus perusahaan sebagian besar dari ingatan (Luckin, Altman, Beneish dicek lewat web).
 - FIN2 ditulis dan direview oleh subagent; hitungan dicek dengan Python (tidak setiap angka kecil), teks belum dibaca orang, PDF belum dibangun. Fakta kasus perusahaan sebagian besar dari ingatan (Carillion dicek lewat pencarian web).
+- FIN3 dan FIN4 ditulis dan direview oleh subagent; hitungan dicek dengan Python (tidak setiap angka kecil), teks belum dibaca orang, PDF belum dibangun. Atribusi penelitian, kasus, dan judul bacaan sebagian besar dari ingatan.
