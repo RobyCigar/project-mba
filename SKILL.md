@@ -71,7 +71,7 @@ Buku Pabrik baru benar-benar lengkap setelah diisi dengan data dari pabrik (hasi
 - Contoh usaha fiktif: Pabrik Lilin Pelita Jaya dan Studio Kanvas. Angka diberi label ilustrasi.
 - Jangan mengarang fakta tentang bisnis pembaca, supplier, harga pasar, resep, atau regulasi. Hal yang cepat berubah ditulis "cek yang terbaru".
 - Format Markdown terbatas (lihat panduan): tanpa LaTeX, HTML, list bertingkat, atau emoji; satu heading `#` per file.
-- Repo ini private karena berisi konteks usaha keluarga. Jangan dibuat publik.
+- Repo ini publik atas keputusan pemilik (2026-12-24), walaupun berisi konteks usaha keluarga. Jangan menambahkan resep, takaran, kontak pemasok, atau angka asli usaha pembaca ke repo.
 
 ## Menilai latihan
 Saat pembaca mengirim jawaban: nilai dengan kunci dan rubrik, tunjukkan langkah yang salah, lalu kaitkan ke pabrik lilinnya. Jangan membocorkan kunci sebelum pembaca mencoba.

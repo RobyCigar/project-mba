@@ -221,7 +221,7 @@ Lihat daftar pekerjaan sendiri. Mana yang hanya ia yang sanggup, mana yang hanya
 
 ### Delegasikan keputusan kecil
 
-Tulis keputusan yang boleh diambil tanpa bertanya dan batasnya. Contoh: Bu Tini boleh menolak batch yang retak atau belang dan meminta ulang; Pak Joko boleh mengubah urutan cetak selama tanggal kirim tidak berubah. Teknik lengkapnya di bab 3.
+Tulis keputusan yang boleh diambil tanpa bertanya dan batasnya. Contoh: Bu Tini boleh menolak batch yang retak atau belang dan meminta ulang; Pak Joko boleh memperbaiki atau mengganti cetakan yang rusak sampai batas biaya yang disepakati. Teknik lengkapnya di bab 3.
 
 ### Bakukan yang berulang
 
@@ -280,7 +280,7 @@ Pertimbangkan lapisan baru bila beberapa hal berikut terjadi bersamaan, bukan ha
 5. Pemimpin lama bersedia benar-benar melepaskan wewenang di wilayah itu.
 6. Usaha sanggup menanggung biayanya walau penjualan sedikit turun.
 
-Syarat kelima paling sering gagal di usaha keluarga. Kalau Bu Tini diangkat menjadi penanggung jawab produksi tetapi Pak Hasan tetap memberi perintah langsung kepada Wati dan mengubah urutan kerja tanpa memberi tahu, lapisan itu hanya menambah kebingungan. Wati punya dua atasan untuk urusan yang sama, keadaan yang oleh C08 bab 10 disebut merusak.
+Syarat kelima paling sering gagal di usaha keluarga. Kalau Bu Tini diangkat menjadi penanggung jawab produksi tetapi Pak Hasan tetap memberi perintah langsung kepada Wati dan mengubah urutan kerja tanpa memberi tahu, lapisan itu hanya menambah kebingungan. Wati punya dua atasan untuk urusan yang sama, dan keputusan yang sudah diserahkan dibatalkan diam-diam, hal yang oleh C08 bab 10 disebut paling merusak.
 
 ### Biaya yang harus dihitung
 
@@ -440,7 +440,7 @@ Pesanan suvenir naik selama tiga bulan. Dua pekerja musiman akan masuk. Dina men
 
 Analisisnya memisahkan dua pertanyaan. Apakah kekurangan waktu nyata? Ya, 8 jam per minggu. Apakah kekurangan itu menetap? Tidak pasti; ia mengikuti musim. Karena itu keputusan yang masuk akal adalah peran **penanggung jawab musim** selama tiga bulan dengan tunjangan, dibarengi kartu takaran dan pemindahan jadwal bahan ke Dina, lalu ditinjau. Jika pada dua musim berikutnya kebutuhan tetap ada di luar musim, peran tetap layak dibicarakan.
 
-Ada satu risiko yang harus dibicarakan terbuka: Pak Joko sudah lama bekerja dan bisa merasa dilewati. Wilayah Bu Tini tidak mencakup pekerjaan Pak Joko. Pak Hasan sebaiknya berbicara dengannya lebih dulu, menjelaskan alasan dan batas peran, sebelum pengumuman.
+Ada satu risiko yang harus dibicarakan terbuka: Pak Joko sudah lama bekerja dan bisa merasa dilewati. Peran itu tidak menjadikan Bu Tini atasan Pak Joko, walau urutan kerja harian yang ia tetapkan ikut menyentuh pekerjaannya. Pak Hasan sebaiknya berbicara dengannya lebih dulu, menjelaskan alasan dan batas peran, sebelum pengumuman.
 
 ### Kasus 3: Lapisan yang Tidak Perlu
 
@@ -507,7 +507,7 @@ Rentang kendali adalah jumlah orang yang dipimpin langsung, dan yang penting ada
 
 ### C. Kasus
 
-11. Toko daring fiktif Rumah Rajut: pemilik bekerja 50 jam, pekerjaan sendiri 24 jam, beban tetap 6 jam. Lima orang: dua perajut lama (2 jam), satu perajut baru (6 jam), satu pengemas (3 jam), satu pengurus pesanan (4 jam). Hitung anggaran waktunya, nilai kesibukannya, lalu usulkan rencana tiga bulan.
+11. Toko daring fiktif Rumah Rajut: pemilik bekerja 50 jam, pekerjaan sendiri 24 jam, beban tetap 6 jam. Lima orang: dua perajut lama (masing-masing 2 jam), satu perajut baru (6 jam), satu pengemas (3 jam), satu pengurus pesanan (4 jam). Hitung anggaran waktunya, nilai kesibukannya, lalu usulkan rencana tiga bulan.
 12. Di Studio Kanvas, Bayu ditawari menjadi "lead engineer" atas Ardi. Bayu menjawab, "Saya lebih suka menulis kode." Bagaimana Raka sebaiknya menanggapi? Buat dua rancangan alternatif dengan kelebihan dan risikonya.
 
 ## Tugas Lapangan: Anggaran Waktu dan Peta Rentang

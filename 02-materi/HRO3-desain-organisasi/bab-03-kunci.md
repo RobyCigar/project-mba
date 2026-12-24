@@ -2,7 +2,7 @@
 
 ## Bagian A: Konsep
 
-**1.** Bagan hanya menunjukkan garis pelaporan. Ia tidak menjawab apa yang boleh diputuskan sendiri, sampai batas mana, dan kapan harus naik. Contoh fiktif: Wati jelas melapor kepada Dina, tetapi tidak jelas apakah ia boleh memberi penggantian lilin retak. Akibatnya semua ditanyakan, atau tiap orang memberi jawaban berbeda.
+**1.** Bagan hanya menunjukkan garis pelaporan. Ia tidak menjawab apa yang boleh diputuskan sendiri, sampai batas mana, dan kapan harus naik. Contoh fiktif: bagan menunjukkan jelas bahwa Wati bekerja di bawah Pak Hasan, tetapi tidak menunjukkan apakah ia boleh memberi penggantian lilin retak. Akibatnya semua ditanyakan, atau tiap orang memberi jawaban berbeda.
 
 **2.** Pintu dua arah bisa dibatalkan dengan biaya wajar, misalnya mengubah urutan cetak hari ini. Pintu satu arah sulit atau mustahil dibatalkan, misalnya sewa jangka panjang. Yang pertama diambil cepat oleh orang yang dekat dengan pekerjaan; yang kedua pantas mendapat masukan lebih banyak, satu pemutus, dan catatan.
 

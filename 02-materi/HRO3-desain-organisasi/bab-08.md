@@ -357,7 +357,7 @@ Nyatakan kapan masa uji selesai. Perbarui deskripsi peran, matriks hak keputusan
 
 ## 8.13 Contoh Terpandu: Hak Rilis di Studio Kanvas
 
-Contoh ini berjalan dari masalah sampai rencana, dalam bentuk ringkas yang bisa kamu tiru.
+Contoh ini berjalan dari masalah sampai rencana, dalam bentuk ringkas yang bisa kamu tiru. Aturan serupa sudah muncul di bab 3; di sini anggap Studio Kanvas belum menjalankannya, dan ikuti jalan sampai ke keputusan itu.
 
 ### Masalah
 

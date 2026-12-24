@@ -65,7 +65,7 @@ Penjelasan lain: tindakan lebih kecil atau mudah, pemilik ikut menentukan tangga
 
 **11.** Unsur yang diharapkan:
 
-- Satu daftar harga sebagai sumber, dengan tanggal berlaku, dan satu pemilik (misalnya anggota keluarga yang mengurus pembelian, disepakati).
+- Satu daftar harga sebagai sumber, dengan tanggal berlaku, dan satu pemilik (misalnya anggota keluarga yang mengurus kasir, disepakati bersama).
 - Kertas di kasir dan pesan grup hanya menunjuk atau dicetak dari sumber; versi lama ditarik.
 - Aturan perubahan: harga berlaku setelah sumber diubah, lalu diumumkan lewat saluran yang disepakati.
 - Siapa boleh memberi potongan dan batasnya, merujuk bab 3.

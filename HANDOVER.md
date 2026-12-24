@@ -3,13 +3,13 @@
 Baca `SKILL.md` dulu (aturan proyek), lalu file ini. Pekerjaan di branch `materi/ent2-lengkap` sudah digabung dan di-push ke `main`.
 
 ## Visibilitas repo
-Aturan proyek di `SKILL.md`: repo harus private. Per 2026-12-24 repo ini terbaca publik; pemilik tetap meminta push ke `main`. Jadikan private bila itu tidak disengaja.
+Pemilik memutuskan repo tetap publik (2026-12-24). Jangan menaruh resep, takaran, kontak pemasok, atau angka asli usaha di sini.
 
 ## Status
 | Bagian | Status |
 |---|---|
 | PRE, C01-C12, OPS, FAM1, AIM, ENT, FIN, TEC, MKT, HRO1, HRO2 | Lengkap dan di-commit |
-| HRO3 desain organisasi | 8 bab, kunci, ujian ada dan lolos cek struktur. Review dihentikan di tengah jalan |
+| HRO3 desain organisasi | Lengkap dan sudah direview |
 | CST1 pemecahan masalah | Hanya bab-03, kunci bab-03, dan bab-05 (belum direview, bisa belum final) |
 | HRO4, CST2, CST3, CST4, CAP | Belum ditulis |
 
