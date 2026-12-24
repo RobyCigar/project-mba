@@ -179,58 +179,6 @@ Catatan yang tidak dirapikan dalam sehari sering tidak bisa dibaca lagi. Sisihka
 
 Kalau dua orang memberi jawaban berbeda, tulis keduanya. Jangan diam-diam memilih salah satu.
 
-### Contoh satu sesi (ilustrasi)
-
-Percakapan berikut karangan, untuk menunjukkan cara menggali satu kalimat sampai bisa ditulis.
-
-Dina bertanya, "Tadi Bapak menunggu dulu sebelum menuang. Menunggu apa?"
-
-Pak Hasan menjawab, "Ya sampai pas."
-
-Daripada bertanya "pas itu apa?", Dina bertanya tentang yang terlihat: "Waktu belum pas, kelihatannya bagaimana? Kalau sudah, apa yang berubah?" Pak Hasan lalu menyebut dua tanda pada permukaan dan bahwa uapnya berbeda.
-
-Dina melanjutkan, "Kalau dituang terlalu cepat, hasilnya jadi apa? Kalau terlambat?" Sekarang ada akibat yang bisa dikenali di produk jadi.
-
-Terakhir, "Besok boleh aku pasang termometer? Bapak tetap yang bilang kapan. Aku hanya mencatat angkanya."
-
-Hasil satu sesi itu masuk ke tiga tempat: tanda visual ke kartu resep (nanti dengan foto), akibat terlalu cepat atau lambat ke tabel jika-maka, dan angka suhu ke buku batch sebagai data yang dikumpulkan. Perhatikan bahwa Dina tidak memaksa jawaban berupa angka pada hari pertama.
-
-### Merapikan setelah sesi
-
-Catatan yang tidak dirapikan dalam sehari sering tidak bisa dibaca lagi. Sisihkan 15 menit untuk menulis ulang dengan tiga tanda:
-
-- **Pasti**: sudah diamati dan dikonfirmasi.
-- **Kata ahli**: disebutkan, tetapi belum kamu saksikan.
-- **Belum jelas**: perlu ditanyakan lagi.
-
-Kalau dua orang memberi jawaban berbeda, tulis keduanya. Jangan diam-diam memilih salah satu.
-
-### Contoh satu sesi (ilustrasi)
-
-Percakapan berikut karangan, untuk menunjukkan cara menggali satu kalimat sampai bisa ditulis.
-
-Dina bertanya, "Tadi Bapak menunggu dulu sebelum menuang. Menunggu apa?"
-
-Pak Hasan menjawab, "Ya sampai pas."
-
-Daripada bertanya "pas itu apa?", Dina bertanya tentang yang terlihat: "Waktu belum pas, kelihatannya bagaimana? Kalau sudah, apa yang berubah?" Pak Hasan lalu menyebut dua tanda pada permukaan dan bahwa uapnya berbeda.
-
-Dina melanjutkan, "Kalau dituang terlalu cepat, hasilnya jadi apa? Kalau terlambat?" Sekarang ada akibat yang bisa dikenali di produk jadi.
-
-Terakhir, "Besok boleh aku pasang termometer? Bapak tetap yang bilang kapan. Aku hanya mencatat angkanya."
-
-Hasil satu sesi itu masuk ke tiga tempat: tanda visual ke kartu resep (nanti dengan foto), akibat terlalu cepat atau lambat ke tabel jika-maka, dan angka suhu ke buku batch sebagai data yang dikumpulkan. Perhatikan bahwa Dina tidak memaksa jawaban berupa angka pada hari pertama.
-
-### Merapikan setelah sesi
-
-Catatan yang tidak dirapikan dalam sehari sering tidak bisa dibaca lagi. Sisihkan 15 menit untuk menulis ulang dengan tiga tanda:
-
-- **Pasti**: sudah diamati dan dikonfirmasi.
-- **Kata ahli**: disebutkan, tetapi belum kamu saksikan.
-- **Belum jelas**: perlu ditanyakan lagi.
-
-Kalau dua orang memberi jawaban berbeda, tulis keduanya. Jangan diam-diam memilih salah satu.
-
 ## 4.5 Mencatat Resep dan Takaran
 
 Resep adalah dokumen paling sensitif sekaligus paling sering kabur. "Sesendok", "sejumput", dan "secukupnya warnanya" tidak bisa dipindahkan ke orang lain.
@@ -568,56 +516,6 @@ Ia memilih gabungan 3, 2, dan 4: menelepon ayah untuk memastikan sendok dan panc
 Setelah pesanan selesai, Dina membuat kartu resep, menyimpan contoh induk, dan menulis aturan: tidak ada pesanan warna khusus yang dianggap selesai sebelum kartu resep dan contohnya disimpan. Biaya kejadian ini bisa dihitung. Kalau 600 batang salah warna dengan biaya bahan Rp 2.500 per batang, risiko bahannya saja Rp 1.500.000, belum termasuk waktu dan kepercayaan pelanggan.
 
 Pertanyaan diskusi: apa yang seharusnya sudah ada sebelum ayahnya pergi, dan siapa yang berwenang memutuskan saat ia tidak ada?
-
-## Pertanyaan yang Sering Muncul
-
-**Bagaimana kalau karyawan tidak suka membaca?** Buat dokumen yang dilihat, bukan dibaca: foto berurutan, sedikit kata, tanda warna. Latih dengan peragaan. Minta mereka ikut memilih foto dan kata-katanya, karena orang lebih mau memakai dokumen yang ikut mereka buat.
-
-**Apa bedanya dengan menghafal saja seperti selama ini?** Hafalan berfungsi selama orangnya ada dan ingat. Dokumen membuat penyimpangan kelihatan: kalau hasil berubah, kamu bisa memeriksa apakah caranya yang berubah. Tanpa catatan, perdebatan hanya soal ingatan siapa yang benar.
-
-**Apakah SOP membuat orang berhenti berpikir?** Bisa, kalau ditulis sebagai perintah tanpa alasan dan tidak boleh diubah. Dengan kolom alasan, batas wewenang, dan jalur usulan perubahan, SOP memberi dasar bersama untuk berpikir.
-
-**Bagaimana kalau cara ayah saya ternyata berisiko?** Catat apa adanya sebagai temuan, jangan dibakukan sebagai SOP. Untuk risiko keselamatan, bicarakan segera dan cari rujukan dari pemasok bahan atau pihak berwenang. SOP tidak boleh mengesahkan cara yang berbahaya hanya karena sudah lama dilakukan.
-
-## Daftar Periksa Buku SOP Versi 1
-
-- Daftar isi dengan kode, versi, dan tanggal tiap dokumen.
-- Peta proses dari bab 2 yang sudah dikoreksi pelaku.
-- Halaman keselamatan dan nomor darurat di depan.
-- Kartu resep, disimpan terpisah dengan akses terbatas.
-- SOP dan instruksi bergambar untuk langkah utama.
-- Titik cek mutu dan contoh induk yang diberi kode.
-- Tabel supplier dengan tanggal pembaruan.
-- Buku batch yang benar-benar terisi.
-- Matriks keterampilan dan rencana latihan.
-- Daftar hal yang belum diketahui, dengan penanggung jawab dan target tanggal.
-
-Butir terakhir sering dilupakan. Lubang yang tertulis bisa diisi, sedangkan lubang yang disembunyikan baru ketahuan saat darurat.
-
-## Pertanyaan yang Sering Muncul
-
-**Bagaimana kalau karyawan tidak suka membaca?** Buat dokumen yang dilihat, bukan dibaca: foto berurutan, sedikit kata, tanda warna. Latih dengan peragaan. Minta mereka ikut memilih foto dan kata-katanya, karena orang lebih mau memakai dokumen yang ikut mereka buat.
-
-**Apa bedanya dengan menghafal saja seperti selama ini?** Hafalan berfungsi selama orangnya ada dan ingat. Dokumen membuat penyimpangan kelihatan: kalau hasil berubah, kamu bisa memeriksa apakah caranya yang berubah. Tanpa catatan, perdebatan hanya soal ingatan siapa yang benar.
-
-**Apakah SOP membuat orang berhenti berpikir?** Bisa, kalau ditulis sebagai perintah tanpa alasan dan tidak boleh diubah. Dengan kolom alasan, batas wewenang, dan jalur usulan perubahan, SOP memberi dasar bersama untuk berpikir.
-
-**Bagaimana kalau cara ayah saya ternyata berisiko?** Catat apa adanya sebagai temuan, jangan dibakukan sebagai SOP. Untuk risiko keselamatan, bicarakan segera dan cari rujukan dari pemasok bahan atau pihak berwenang. SOP tidak boleh mengesahkan cara yang berbahaya hanya karena sudah lama dilakukan.
-
-## Daftar Periksa Buku SOP Versi 1
-
-- Daftar isi dengan kode, versi, dan tanggal tiap dokumen.
-- Peta proses dari bab 2 yang sudah dikoreksi pelaku.
-- Halaman keselamatan dan nomor darurat di depan.
-- Kartu resep, disimpan terpisah dengan akses terbatas.
-- SOP dan instruksi bergambar untuk langkah utama.
-- Titik cek mutu dan contoh induk yang diberi kode.
-- Tabel supplier dengan tanggal pembaruan.
-- Buku batch yang benar-benar terisi.
-- Matriks keterampilan dan rencana latihan.
-- Daftar hal yang belum diketahui, dengan penanggung jawab dan target tanggal.
-
-Butir terakhir sering dilupakan. Lubang yang tertulis bisa diisi, sedangkan lubang yang disembunyikan baru ketahuan saat darurat.
 
 ## Pertanyaan yang Sering Muncul
 

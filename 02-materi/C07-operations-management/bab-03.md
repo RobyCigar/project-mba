@@ -196,70 +196,6 @@ Kapasitas cetakan     = 2 x 390 / 240 = 3,25 batch = 325 batang
 
 Hilang 25 batang per hari. Obatnya bisa berupa urutan warna dari muda ke tua, mengelompokkan pesanan sewarna, atau membersihkan di luar waktu cetakan dibutuhkan. Penjadwalan urutan dibahas di bab 8.
 
-### Uji dengan jadwal hari pertama
-
-Cara terbaik memeriksa angka kapasitas adalah menyusunnya sebagai jadwal. Contoh angka ilustrasi, dimulai dari cetakan kosong dan panci dingin, dengan urutan seperti jadwal bab 2. Waktu dalam menit sejak mulai.
-
-| Batch | Set cetakan | Leleh dan campur | Tuang | Dingin | Lepas |
-|---|---|---|---|---|---|
-| 1 | Set 1 | 10 sampai 58 | 58 sampai 73 | 73 sampai 253 | 253 sampai 273 |
-| 2 | Set 2 | 58 sampai 106 | 106 sampai 121 | 121 sampai 301 | 301 sampai 321 |
-| 3 | Set 1 | 250 sampai 298 | 298 sampai 313 | 313 sampai 493 | Melewati jam kerja |
-| 4 | Set 2 | 298 sampai 346 | 346 sampai 361 | 361 sampai 541 | Melewati jam kerja |
-
-Sumbu untuk batch 3 dipasang pada menit 273 sampai 298, segera setelah set 1 kosong. Pada hari pertama ini hanya 200 batang yang dilepas sebelum menit 420. Dua batch lagi masih ada di cetakan. Kalau cetakan berisi boleh ditinggal semalam dengan aman, keduanya dilepas pagi berikutnya, dan rata-rata jangka panjang bisa mendekati 350. Kalau tidak boleh, batch 3 dan 4 tidak boleh dituang, dan kapasitas harian pabrik ini sebenarnya 200 batang.
-
-Selisih 200 dan 350 sangat besar, dan asalnya hanya satu asumsi. Karena itu jangan berhenti di rumus. Tanyakan kepada ayahmu apa yang biasa terjadi pada cetakan menjelang pulang, lalu buat jadwal yang sesuai dengan jawabannya. Sisa bab ini memakai 350 dengan asumsi cetakan berisi boleh ditinggal setelah semua sumber panas dimatikan.
-
-Jadwal juga memperlihatkan hal yang tidak tampak di tabel kapasitas: panci menganggur dari menit 106 sampai 250. Itu bukan pemborosan yang perlu diisi. Di jam itu tidak ada cetakan yang bisa menerima isinya.
-
-### Ganti warna dan setup
-
-**Setup** atau changeover adalah pekerjaan untuk beralih dari satu jenis produk ke jenis lain, misalnya membersihkan sisa warna. Pengaruhnya pada kapasitas bergantung pada sumber daya mana yang terkena.
-
-Contoh angka ilustrasi terpisah. Kalau pembersihan panci makan 20 menit dan terjadi tiga kali sehari, panci kehilangan 60 menit. Sisa 360 menit masih cukup untuk 360 / 48 = 7,5 batch, jauh di atas kebutuhan cetakan. Output tidak berubah.
-
-Sebaliknya, kalau tiap set cetakan harus dibersihkan 15 menit sebanyak dua kali sehari karena ganti warna:
-
-```
-Waktu cetakan tersisa = 420 - (2 x 15) = 390 menit
-Kapasitas cetakan     = 2 x 390 / 240 = 3,25 batch = 325 batang
-```
-
-Hilang 25 batang per hari. Obatnya bisa berupa urutan warna dari muda ke tua, mengelompokkan pesanan sewarna, atau membersihkan di luar waktu cetakan dibutuhkan. Penjadwalan urutan dibahas di bab 8.
-
-### Uji dengan jadwal hari pertama
-
-Cara terbaik memeriksa angka kapasitas adalah menyusunnya sebagai jadwal. Contoh angka ilustrasi, dimulai dari cetakan kosong dan panci dingin, dengan urutan seperti jadwal bab 2. Waktu dalam menit sejak mulai.
-
-| Batch | Set cetakan | Leleh dan campur | Tuang | Dingin | Lepas |
-|---|---|---|---|---|---|
-| 1 | Set 1 | 10 sampai 58 | 58 sampai 73 | 73 sampai 253 | 253 sampai 273 |
-| 2 | Set 2 | 58 sampai 106 | 106 sampai 121 | 121 sampai 301 | 301 sampai 321 |
-| 3 | Set 1 | 250 sampai 298 | 298 sampai 313 | 313 sampai 493 | Melewati jam kerja |
-| 4 | Set 2 | 298 sampai 346 | 346 sampai 361 | 361 sampai 541 | Melewati jam kerja |
-
-Sumbu untuk batch 3 dipasang pada menit 273 sampai 298, segera setelah set 1 kosong. Pada hari pertama ini hanya 200 batang yang dilepas sebelum menit 420. Dua batch lagi masih ada di cetakan. Kalau cetakan berisi boleh ditinggal semalam dengan aman, keduanya dilepas pagi berikutnya, dan rata-rata jangka panjang bisa mendekati 350. Kalau tidak boleh, batch 3 dan 4 tidak boleh dituang, dan kapasitas harian pabrik ini sebenarnya 200 batang.
-
-Selisih 200 dan 350 sangat besar, dan asalnya hanya satu asumsi. Karena itu jangan berhenti di rumus. Tanyakan kepada ayahmu apa yang biasa terjadi pada cetakan menjelang pulang, lalu buat jadwal yang sesuai dengan jawabannya. Sisa bab ini memakai 350 dengan asumsi cetakan berisi boleh ditinggal setelah semua sumber panas dimatikan.
-
-Jadwal juga memperlihatkan hal yang tidak tampak di tabel kapasitas: panci menganggur dari menit 106 sampai 250. Itu bukan pemborosan yang perlu diisi. Di jam itu tidak ada cetakan yang bisa menerima isinya.
-
-### Ganti warna dan setup
-
-**Setup** atau changeover adalah pekerjaan untuk beralih dari satu jenis produk ke jenis lain, misalnya membersihkan sisa warna. Pengaruhnya pada kapasitas bergantung pada sumber daya mana yang terkena.
-
-Contoh angka ilustrasi terpisah. Kalau pembersihan panci makan 20 menit dan terjadi tiga kali sehari, panci kehilangan 60 menit. Sisa 360 menit masih cukup untuk 360 / 48 = 7,5 batch, jauh di atas kebutuhan cetakan. Output tidak berubah.
-
-Sebaliknya, kalau tiap set cetakan harus dibersihkan 15 menit sebanyak dua kali sehari karena ganti warna:
-
-```
-Waktu cetakan tersisa = 420 - (2 x 15) = 390 menit
-Kapasitas cetakan     = 2 x 390 / 240 = 3,25 batch = 325 batang
-```
-
-Hilang 25 batang per hari. Obatnya bisa berupa urutan warna dari muda ke tua, mengelompokkan pesanan sewarna, atau membersihkan di luar waktu cetakan dibutuhkan. Penjadwalan urutan dibahas di bab 8.
-
 ## 3.4 Bottleneck
 
 **Bottleneck** adalah sumber daya yang kapasitasnya paling kecil dibandingkan kebutuhan, sehingga menentukan output seluruh proses. Namanya diambil dari leher botol: seberapa pun besar botolnya, air keluar selebar lehernya.
@@ -580,26 +516,6 @@ Pilihan sesuai urutan TOC:
 Kalau review turun menjadi 0,5 jam, kapasitas review menjadi 20 video, dan bottleneck pindah ke edit akhir dengan 12 video per minggu. Output naik dari 10 ke 12, bukan ke 20.
 
 Pertanyaan diskusi: risiko apa yang muncul kalau pemeriksaan mutu dipersingkat, dan bagaimana kamu memantaunya?
-
-## Pertanyaan yang Sering Muncul
-
-**Bagaimana kalau bottleneck berpindah tiap hari?** Itu sering terjadi kalau campuran produk berubah. Hitung kapasitas untuk dua atau tiga campuran yang paling umum. Kalau pembatasnya berbeda, susun jadwal supaya produk yang membebani sumber daya berbeda saling berselang, dan pilih satu sumber daya yang paling sering membatasi sebagai fokus perbaikan.
-
-**Bagaimana kalau tidak ada satu pun yang penuh, tetapi pesanan tetap telat?** Berarti masalahnya bukan kapasitas rata-rata. Periksa keterlambatan bahan, pesanan yang menunggu diteruskan, keputusan yang menunggu satu orang, dan permintaan yang menumpuk di hari tertentu. Peta lead time di bab 2 lebih berguna daripada tabel kapasitas untuk kasus ini.
-
-**Perlukah data berbulan-bulan sebelum menghitung?** Tidak. Hitungan kasar dari tiga batch sudah cukup untuk menunjukkan sumber daya mana yang jauh lebih sempit. Kalau dua sumber daya angkanya berdekatan, atau keputusannya mahal, ukur lebih banyak.
-
-**Apakah karyawan yang tidak di bottleneck boleh dibiarkan menunggu?** Menunggu sesekali wajar. Tetapi siapkan daftar pekerjaan pendukung yang tidak menambah tumpukan: menyiapkan sumbu, merawat alat, membersihkan, mencatat, dan berlatih tugas lain. Jelaskan alasannya, supaya orang tidak merasa harus terlihat sibuk.
-
-## Pertanyaan yang Sering Muncul
-
-**Bagaimana kalau bottleneck berpindah tiap hari?** Itu sering terjadi kalau campuran produk berubah. Hitung kapasitas untuk dua atau tiga campuran yang paling umum. Kalau pembatasnya berbeda, susun jadwal supaya produk yang membebani sumber daya berbeda saling berselang, dan pilih satu sumber daya yang paling sering membatasi sebagai fokus perbaikan.
-
-**Bagaimana kalau tidak ada satu pun yang penuh, tetapi pesanan tetap telat?** Berarti masalahnya bukan kapasitas rata-rata. Periksa keterlambatan bahan, pesanan yang menunggu diteruskan, keputusan yang menunggu satu orang, dan permintaan yang menumpuk di hari tertentu. Peta lead time di bab 2 lebih berguna daripada tabel kapasitas untuk kasus ini.
-
-**Perlukah data berbulan-bulan sebelum menghitung?** Tidak. Hitungan kasar dari tiga batch sudah cukup untuk menunjukkan sumber daya mana yang jauh lebih sempit. Kalau dua sumber daya angkanya berdekatan, atau keputusannya mahal, ukur lebih banyak.
-
-**Apakah karyawan yang tidak di bottleneck boleh dibiarkan menunggu?** Menunggu sesekali wajar. Tetapi siapkan daftar pekerjaan pendukung yang tidak menambah tumpukan: menyiapkan sumbu, merawat alat, membersihkan, mencatat, dan berlatih tugas lain. Jelaskan alasannya, supaya orang tidak merasa harus terlihat sibuk.
 
 ## Pertanyaan yang Sering Muncul
 

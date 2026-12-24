@@ -150,27 +150,6 @@ Uji sebuah menu dengan tiga pertanyaan. Apakah pelanggan yang baik benar-benar l
 
 Tidak semua sinyal menambah nilai. Kalau semua produsen berlomba memakai kemasan makin mewah hanya untuk terlihat bermutu, biaya naik sementara pembeli tidak mendapat lilin yang lebih baik. Spence sendiri menunjukkan bahwa sinyal bisa memisahkan orang sekaligus memboroskan sumber daya. Pilih sinyal yang sekaligus berguna bagi pembeli, misalnya garansi atau petunjuk pemakaian yang aman, bukan yang hanya berkilau.
 
-### Screening lewat menu pilihan
-
-Screening yang paling halus tidak mengajukan pertanyaan apa pun. Kamu menyusun dua atau tiga pilihan sehingga tiap jenis pelanggan memilih sendiri yang dirancang untuknya. Ini disebut **seleksi mandiri** (self-selection).
-
-Contoh untuk tempo. Pelita Jaya menawarkan dua paket kepada toko baru (angka ilustrasi, pesanan 1.000 batang dengan harga daftar Rp 6.000, total Rp 6.000.000).
-
-| Paket | Syarat | Yang dibayar toko |
-|---|---|---|
-| Tunai | Bayar saat barang diterima, potongan 3% | Rp 5.820.000 |
-| Tempo | Uang muka 30%, sisa 30 hari, harga penuh | Rp 6.000.000 |
-
-Toko yang kasnya cukup akan menimbang potongan Rp 180.000 dan cenderung memilih tunai. Toko yang kasnya sedang sempit memilih tempo, tetapi uang muka 30% menyaring mereka yang bahkan tidak sanggup membayar sebagian. Pilihan mereka memberi informasi yang tidak akan kamu dapat dari bertanya, "Usaha Bapak lancar?"
-
-Potongan 3% punya harga. Dari margin Rp 2.400 per batang, potongan Rp 180 per batang adalah 7,5% dari margin. Kamu membayar informasi dan kas yang lebih cepat dengan angka itu. Apakah sepadan bergantung pada seberapa sering piutang macet dan seberapa ketat kasmu.
-
-Uji sebuah menu dengan tiga pertanyaan. Apakah pelanggan yang baik benar-benar lebih suka paket yang kamu maksud untuknya? Apakah paket itu tidak menguntungkan bagi yang berisiko untuk ditiru? Apakah syaratnya mudah dijelaskan dalam satu kalimat? Cara memakai menu untuk harga kepada kelompok pelanggan berbeda dibahas di bab 6.
-
-### Sinyal yang mahal tetapi sia-sia
-
-Tidak semua sinyal menambah nilai. Kalau semua produsen berlomba memakai kemasan makin mewah hanya untuk terlihat bermutu, biaya naik sementara pembeli tidak mendapat lilin yang lebih baik. Spence sendiri menunjukkan bahwa sinyal bisa memisahkan orang sekaligus memboroskan sumber daya. Pilih sinyal yang sekaligus berguna bagi pembeli, misalnya garansi atau petunjuk pemakaian yang aman, bukan yang hanya berkilau.
-
 ## 8.4 Moral Hazard
 
 **Moral hazard** terjadi ketika setelah sebuah kesepakatan, satu pihak berperilaku lebih berisiko atau kurang teliti karena sebagian akibatnya ditanggung orang lain, dan perilakunya tidak mudah diamati.
@@ -204,14 +183,6 @@ p >= 0,2
 Jadi pemeriksaan acak pada sekitar satu dari lima batch sudah cukup secara hitungan, tidak perlu semuanya. Ini alasan **pemeriksaan acak** efektif, dan mengapa jadwalnya tidak boleh bisa ditebak (ingat strategi campuran di bab 7).
 
 Hitungan ini hanya kerangka. Orang juga digerakkan oleh rasa bangga, keadilan, dan hubungan. Selain itu, pemotongan upah diatur oleh hukum ketenagakerjaan. Jangan menerapkan denda apa pun tanpa mengecek aturan terbaru. Cara yang lebih aman biasanya adalah bonus yang diperoleh, bukan upah yang dipotong.
-
-### Moral hazard dan jaminan
-
-Obat yang lazim di asuransi adalah membuat tertanggung tetap ikut menanggung, misalnya lewat **risiko sendiri** (deductible), yaitu bagian kerugian pertama yang dibayar sendiri, atau pembagian biaya. Logikanya berlaku di luar asuransi: orang lebih hati-hati kalau sebagian akibat jatuh kepadanya.
-
-Contoh: Pelita Jaya menanggung seluruh penggantian lilin yang rusak saat diangkut oleh jasa kurir lokal. Kurir tidak punya alasan menata dus dengan hati-hati. Kalau perjanjian menyebut bahwa kerusakan akibat penanganan dibagi, dan serah terima difoto di kedua ujung, kehati-hatian menjadi urusan bersama. Syaratnya, bagian yang dibebankan wajar. Kalau terlalu berat, kurir yang baik menolak, dan yang menerima justru yang tidak berniat membayar. Itu adverse selection yang lahir dari obat moral hazard.
-
-Pertukarannya selalu ada: makin penuh perlindungan bagi agent, makin lemah dorongannya untuk hati-hati. Makin besar risiko yang dibebankan, makin kuat dorongannya, tetapi makin mahal imbalan yang ia minta untuk mau bergabung.
 
 ### Moral hazard dan jaminan
 
@@ -262,18 +233,6 @@ Apakah layak bagi Pelita Jaya?
 Bonus layak. Namun bonus Rp 1.000.000 adalah yang terburuk: tidak cukup mengubah perilaku, tetapi tetap dibayar 40% dari waktu, sehingga bersih hanya Rp 1.600.000. Insentif yang tanggung bisa lebih mahal daripada tanpa insentif.
 
 Perhatikan juga bahwa gaji pokoknya tetap harus memenuhi syarat partisipasi.
-
-### Membaca tabelnya dengan hati-hati
-
-Hitungan tadi bertumpu pada peluang 80% dan 40%. Di dunia nyata, kamu jarang tahu angka itu. Uji kepekaannya: kalau usaha penuh hanya menaikkan peluang dari 40% ke 55%, bonus minimum menjadi 600.000 / 0,15 = Rp 4.000.000. Margin harapan dengan usaha penuh 0,55 x 5.000.000 = Rp 2.750.000, dikurangi bonus harapan 0,55 x 4.000.000 = Rp 2.200.000, tersisa Rp 550.000, jauh lebih buruk daripada Rp 2.000.000 tanpa bonus.
-
-Pelajarannya: insentif berbasis hasil paling murah ketika usaha sangat menentukan hasil. Kalau hasil lebih banyak ditentukan keberuntungan, membayar berdasarkan hasil berarti membeli undian. Dalam keadaan itu, gaji tetap dengan pemeriksaan kegiatan yang bisa diamati (jumlah kunjungan, tindak lanjut tercatat) sering lebih masuk akal.
-
-### Bonus tim dan penumpang
-
-Misalkan tiga orang di bagian produksi mendapat bonus Rp 900.000 dibagi rata kalau tim mencapai target. Seorang anggota yang menambah usaha senilai Rp 200.000 baginya hanya menikmati sepertiga dari hasil usahanya sendiri. Kalau tambahan usahanya menaikkan peluang tim mencapai target sebesar 30 poin persen, tambahan bonus harapan untuk dirinya hanya 0,3 x 300.000 = Rp 90.000, lebih kecil daripada Rp 200.000. Hitungan murni menyuruhnya menumpang, walaupun bagi usaha usaha itu mungkin sangat bernilai.
-
-Bonus tim bekerja lebih baik kalau timnya kecil, kontribusi saling terlihat, anggota bekerja sama untuk jangka panjang (permainan berulang, bab 7), dan ada rasa saling bertanggung jawab. Pada tim tiga atau empat orang yang saling mengenal, syarat itu sering terpenuhi, tetapi jangan diasumsikan. Perhatikan.
 
 ### Membaca tabelnya dengan hati-hati
 
@@ -389,16 +348,6 @@ Kontrak semacam ini rapuh di saat pergantian generasi. Karyawan punya kesepahama
 
 Satu informasi yang paling berharga bagi pemimpin adalah kabar buruk yang datang cepat: batch gagal, pesanan salah, bahan hampir habis. Kalau orang yang melapor dimarahi, insentifnya adalah menyembunyikan. Aturan sederhana yang bisa dicoba: kesalahan yang dilaporkan sendiri dibahas sebagai masalah proses, sedangkan penyembunyian dibahas sebagai masalah kepercayaan. Aturan itu hanya kredibel kalau pemimpin menepatinya pada kesalahan pertama yang mahal. Kepemimpinan dan rasa aman untuk berbicara dibahas di C08 dan C09.
 
-### Janji yang tidak bisa ditulis
-
-Banyak hal penting tidak mungkin dimasukkan kontrak: "bekerja dengan hati", "bantu kalau ada yang kewalahan", "beri tahu kalau mesin mulai aneh". Para ekonom menyebut kesepakatan yang dijaga oleh hubungan, bukan oleh pengadilan, sebagai **kontrak relasional** (relational contract). Ia bertahan karena kedua pihak menilai masa depan hubungan lebih berharga daripada keuntungan mengingkari, persis logika permainan berulang di bab 7.
-
-Kontrak semacam ini rapuh di saat pergantian generasi. Karyawan punya kesepahaman tak tertulis dengan Pak Hasan: pinjaman kecil saat mendesak, kelonggaran saat ada hajatan, tambahan saat musim ramai. Kalau penerus datang membawa lembar aturan dan menghapus semua itu karena "tidak tercatat", karyawan membaca bahwa janji lama tidak berlaku, lalu memberi tepat sebatas yang tertulis. Sebelum membenahi, tanyakan apa saja kesepahaman yang ada, mana yang akan dilanjutkan, dan sampaikan terang-terangan kalau ada yang berubah beserta alasannya.
-
-### Memberi tahu kabar buruk
-
-Satu informasi yang paling berharga bagi pemimpin adalah kabar buruk yang datang cepat: batch gagal, pesanan salah, bahan hampir habis. Kalau orang yang melapor dimarahi, insentifnya adalah menyembunyikan. Aturan sederhana yang bisa dicoba: kesalahan yang dilaporkan sendiri dibahas sebagai masalah proses, sedangkan penyembunyian dibahas sebagai masalah kepercayaan. Aturan itu hanya kredibel kalau pemimpin menepatinya pada kesalahan pertama yang mahal. Kepemimpinan dan rasa aman untuk berbicara dibahas di C08 dan C09.
-
 ## 8.8 Pengetahuan yang Hanya Ada di Satu Kepala
 
 Asimetri informasi tidak hanya terjadi antara usaha dan pihak luar. Di banyak usaha keluarga, asimetri terbesar ada di dalam.
@@ -496,20 +445,6 @@ Kalau pemasok baru menaikkan tingkat cacat lebih dari sekitar 3 poin persen, pen
 ### Refleksi
 
 Dina memulai dengan menyalahkan orang, sedangkan akar masalahnya ada pada desain: ukuran yang tidak lengkap dan informasi yang tidak dicatat. Pak Hasan, di sisi lain, memegang cara menguji parafin yang tidak pernah ditulis. Perbaikan butuh keduanya.
-
-## 8.11 Lembar Kerja: Lima Pertanyaan
-
-Sebelum sebuah kesepakatan baru, baik dengan karyawan, reseller, supplier, klien, maupun vendor AI, isi lima baris ini.
-
-| Pertanyaan | Contoh isian untuk pemasok parafin baru (ilustrasi) |
-|---|---|
-| Apa yang mereka tahu dan saya tidak? | Komposisi campuran, kestabilan pasokan |
-| Apa yang bisa mereka lakukan tanpa saya lihat? | Mengganti mutu setelah pesanan pertama |
-| Apa untungnya bagi mereka kalau berperilaku baik? | Pesanan berulang tiap bulan |
-| Bagaimana saya akan tahu? | Uji leleh dan nyala tiap kiriman |
-| Apa yang terjadi kalau dilanggar? | Retur, pembayaran tahap dua ditahan sesuai perjanjian, pindah ke cadangan |
-
-Kalau baris ketiga kosong, kamu mengandalkan niat baik semata. Kalau baris keempat kosong, janji apa pun di baris kelima tidak akan pernah dipakai. Lalu baca tabel itu sekali lagi dari sisi mereka, dengan menukar "saya" dan "mereka": apa yang membuat mereka ragu terhadap usahamu, dan sinyal apa yang bisa kamu berikan? Membayar tepat waktu dan memberi perkiraan pesanan lebih awal adalah sinyal yang murah bagi usaha yang sehat.
 
 ## 8.11 Lembar Kerja: Lima Pertanyaan
 

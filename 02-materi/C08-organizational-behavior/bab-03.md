@@ -410,63 +410,6 @@ Perhatikan juga kalimat "Aku yang salah belum cerita". Mengakui bagianmu sendiri
 
 Jangan berharap satu percakapan mengubah semuanya. Kalau hubungan sudah lama renggang, percakapan pertama mungkin hanya menghasilkan jawaban pendek. Itu juga informasi. Yang membangun kepercayaan adalah ketika orang melihat bahwa apa yang ia sampaikan benar-benar ditindaklanjuti dan tidak dipakai untuk menyalahkannya.
 
-## 3.10 Contoh Percakapan Motivasi
-
-Teori baru berguna kalau bisa dipakai dalam obrolan lima belas menit. Berikut contoh fiktif. Dina ingin memahami mengapa Mbak Rini sering menunda mencatat jumlah kotak yang sudah dikemas.
-
-### Versi yang menutup pintu
-
-> Dina: "Mbak, kok catatan kemasan kosong lagi? Kan sudah dibilang."
->
-> Mbak Rini: "Iya, maaf, lupa."
->
-> Dina: "Tolong lebih rajin, ya. Ini penting."
->
-> Mbak Rini: "Iya."
-
-Percakapan selesai cepat dan tidak ada yang dipelajari. Dina tidak tahu mata rantai mana yang putus. Kata "lupa" adalah jawaban paling aman bagi orang yang tidak ingin berdebat dengan anak pemilik.
-
-### Versi yang membuka informasi
-
-> Dina: "Mbak, aku mau beresin catatan kemasan, dan aku belum yakin caranya sudah enak. Boleh ceritakan, biasanya kapan Mbak sempat mengisinya?"
->
-> Mbak Rini: "Kalau sudah selesai semua. Tapi sering sudah sore, buru-buru pulang."
->
-> Dina: "Kalau diisi di tengah jalan, apa yang bikin susah?"
->
-> Mbak Rini: "Tangannya licin. Bukunya juga di meja depan."
->
-> Dina: "Menurut Mbak, catatan itu dipakai untuk apa?"
->
-> Mbak Rini: "Nggak tahu, Mbak. Buat dicek Bapak, mungkin."
->
-> Dina: "Aku yang salah belum cerita. Catatan itu yang aku pakai untuk jawab pelanggan pesanannya sudah siap atau belum. Kalau taruh papan kecil di meja kemas dan cukup coret per sepuluh kotak, kira-kira bisa?"
->
-> Mbak Rini: "Bisa. Kalau papannya di dekat tumpukan kardus."
->
-> Dina: "Kita coba seminggu. Jumat kita lihat bareng. Kalau masih repot, ganti caranya."
-
-### Apa yang terjadi di sini
-
-| Bagian percakapan | Yang diperiksa | Temuan |
-|---|---|---|
-| "Kapan sempat mengisinya?" | Kesempatan | Waktu pengisian bertabrakan dengan jam pulang |
-| "Apa yang bikin susah?" | Kesempatan dan expectancy | Tangan licin, buku jauh |
-| "Dipakai untuk apa?" | Makna dan instrumentality | Ia tidak tahu akibat dari catatan itu |
-| "Kira-kira bisa?" | Otonomi dan komitmen | Ia ikut menentukan letak papan |
-| "Jumat kita lihat bareng" | Umpan balik | Ada titik tinjau yang jelas |
-
-Perhatikan juga kalimat "Aku yang salah belum cerita". Mengakui bagianmu sendiri menurunkan sikap bertahan dan memberi contoh bahwa membicarakan masalah itu aman. Keamanan untuk berbicara ini akan kamu pelajari lebih jauh di bab 5.
-
-### Tanda percakapanmu berjalan baik
-
-- Lawan bicara berbicara lebih banyak daripada kamu.
-- Kamu mendapat minimal satu fakta yang sebelumnya tidak kamu tahu.
-- Langkah berikutnya kecil, punya tanggal tinjau, dan sebagian berasal dari usulannya.
-- Kamu tidak menjanjikan sesuatu yang belum bisa kamu pastikan.
-
-Jangan berharap satu percakapan mengubah semuanya. Kalau hubungan sudah lama renggang, percakapan pertama mungkin hanya menghasilkan jawaban pendek. Itu juga informasi. Yang membangun kepercayaan adalah ketika orang melihat bahwa apa yang ia sampaikan benar-benar ditindaklanjuti dan tidak dipakai untuk menyalahkannya.
-
 ## Studi Kasus: Mas Dedi Berubah
 
 Kasus fiktif. Semua angka adalah angka ilustrasi.

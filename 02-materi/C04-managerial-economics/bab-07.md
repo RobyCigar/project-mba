@@ -466,10 +466,6 @@ Dina juga menulis **aturan tindak lanjut**: tinjau setiap dua minggu, catat pesa
 
 Dua minggu pertama, satu toko grosir menerima tawaran Rp 5.600 dan satu lagi memindahkan 500 batang. Volume toko kecil tetap. Dina tidak mengubah harga lagi, karena angka itu masih di atas skenario diam, dan ia mencatat bahwa perkiraannya tentang toko kedua meleset. Keputusan strategis jarang selesai sekali jalan. Yang membedakan pemain baik adalah mencatat dugaan, membandingkannya dengan kejadian, lalu memperbarui payoff. Kalau tidak pernah ditulis, semua hasil akan terasa "sudah saya duga".
 
-### Sebulan kemudian
-
-Dua minggu pertama, satu toko grosir menerima tawaran Rp 5.600 dan satu lagi memindahkan 500 batang. Volume toko kecil tetap. Dina tidak mengubah harga lagi, karena angka itu masih di atas skenario diam, dan ia mencatat bahwa perkiraannya tentang toko kedua meleset. Keputusan strategis jarang selesai sekali jalan. Yang membedakan pemain baik adalah mencatat dugaan, membandingkannya dengan kejadian, lalu memperbarui payoff. Kalau tidak pernah ditulis, semua hasil akan terasa "sudah saya duga".
-
 ## Kesalahan Umum
 
 - Menyusun payoff hanya dari sudut pandang sendiri, seolah lawan punya biaya dan tujuan yang sama.
