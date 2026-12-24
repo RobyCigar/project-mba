@@ -134,7 +134,7 @@ Dina mencatat satu bulan toko Pelita Jaya (angka ilustrasi). Unit: orang unik ba
 
 - Chat 15% bukan "rendah" atau "tinggi". Tidak ada angka umum yang berlaku untuk semua produk. Bandingkan dengan datamu sendiri pada bulan sebelumnya, pada kondisi yang mirip.
 - Angka 120 ke 48 tidak berarti 72 orang menolak harga. Sebagian mungkin masih menimbang, sebagian belum sempat membayar.
-- Baris beli ulang diukur pada waktu yang berbeda dari baris lain. Pembeli bulan ini belum punya kesempatan 60 hari. Angka 16 di sini berasal dari kelompok pembeli dua bulan sebelumnya yang berjumlah 48. Tulis keterangan itu, atau pisahkan tabelnya.
+- Baris beli ulang diukur pada waktu yang berbeda dari baris lain. Pembeli bulan ini belum punya kesempatan 60 hari. Angka 16 di sini berasal dari kelompok pembeli dua bulan sebelumnya yang berjumlah 48. Tulis keterangan itu, atau pisahkan tabelnya. Hal yang sama berlaku untuk konversi kumulatif 1,3% di baris itu, yang mencampur dua kelompok dan hanya gambaran kasar.
 
 ### Menghitung kehilangan
 
@@ -181,8 +181,8 @@ Cara yang lebih jujur: ambil kelompok orang yang mulai pada periode yang sama, l
 | Kelompok chat minggu ke- | Jumlah chat | Bayar dalam 1 hari | Bayar dalam 7 hari | Bayar dalam 30 hari |
 |---|---|---|---|---|
 | 1 April | 100 | 18 (18%) | 30 (30%) | 36 (36%) |
-| 8 April | 80 | 12 (15%) | 22 (28%) | belum selesai |
-| 15 April | 90 | 9 (10%) | belum selesai | belum selesai |
+| 15 April | 80 | 12 (15%) | 22 (28%) | belum selesai |
+| 29 April | 90 | 9 (10%) | belum selesai | belum selesai |
 
 Cara membacanya:
 
@@ -302,9 +302,9 @@ Pengunjung harus naik dari 1.200 menjadi 2.000, atau 67% lebih banyak. Dari mana
 |---|---|---|
 | Persentase bertahan | 4,0% | 2.000 |
 | Pengunjung tambahan lebih lemah | 3,2% | 2.500 |
-| Perbaikan chat dan balasan berhasil | 5,4% | sekitar 1.481 |
+| Perbaikan chat dan balasan berhasil | 5,44% | sekitar 1.471 |
 
-Angka 5,4% berasal dari 4,0% x 17/15 x 80/66,7, yaitu 5,44%. Gunakan skenario sebagai rentang, bukan janji.
+Angka 5,44% berasal dari 4,0% x 17/15 x 80/66,7. Gunakan skenario sebagai rentang, bukan janji.
 
 ### Periksa kapasitas
 
@@ -487,6 +487,21 @@ Tulis kepada orang yang mencatat:
 
 Jangan mengaitkan bonus hanya pada jumlah chat atau jumlah penawaran. Orang akan mengirim penawaran kepada siapa saja. Lihat hasil sampai pembayaran yang tidak dibatalkan.
 
+### Mencocokkan corong dengan uang
+
+Corong yang dicatat tangan atau oleh pelacak bisa melenceng tanpa ada yang menyadari. Sekali seminggu, cocokkan tahap terakhirnya dengan catatan yang paling sulit keliru: mutasi rekening, rekap pencairan marketplace, atau buku pesanan yang ditandatangani. Ini disebut **rekonsiliasi**.
+
+Misalkan lembar corong mencatat 19 pembayaran, sedangkan buku pesanan menunjukkan 22 pesanan baru yang sudah dibayar (angka ilustrasi).
+
+```
+Tidak tercatat di corong = 22 - 19 = 3 pesanan
+Cakupan pencatatan       = 19 / 22 = 86,4%
+```
+
+Telusuri ketiganya satu per satu. Mungkin pembeli membayar langsung di bengkel, admin lain yang melayani, atau pesanan datang lewat telepon. Jangan menambahkannya diam-diam ke tahap bayar, karena ketiga orang itu tidak pernah dihitung sebagai chat dan konversimu akan naik secara semu. Pilih satu jalan: catat mereka lengkap dari tahap pertama, atau beri baris terpisah "di luar corong". Kalau cakupan terus di bawah sekitar sembilan dari sepuluh, perbaiki cara mencatat dulu sebelum menafsirkan persentase apa pun. Batas itu pilihan kerja, bukan standar.
+
+Periksa juga arah sebaliknya: pembayaran yang tercatat di corong tetapi tidak ada di rekening. Bisa jadi uang muka belum diterima, pesanan batal, atau bukti transfer palsu. Barang sebaiknya tidak dikirim hanya berdasarkan tangkapan layar; cek uangnya benar-benar masuk.
+
 ### Data pribadi
 
 Lembar corong tidak perlu memuat nama lengkap, alamat, atau isi percakapan. Cukup kode pelanggan, tanggal, tahap, dan sumber. Batasi akses, dan hapus yang tidak diperlukan. Aturannya dibahas di bab 8; cek ketentuan terbaru.
@@ -510,7 +525,7 @@ Bayar per penawaran = 19 / 52 = 36,5%
 
 **Yang tidak ia lakukan.** Ia tidak menambah iklan, tidak mengganti semua foto, dan tidak mengganti admin, semuanya sekaligus. Kalau tiga hal diubah bersamaan, tidak ada yang tahu mana yang bekerja.
 
-**Batas kesimpulan.** Dengan sekitar 80 chat per dua minggu, perubahan beberapa poin tidak bisa dibedakan dari kebetulan. Dina akan menilai setelah empat minggu dan membaca ulang chat, bukan hanya persentase.
+**Batas kesimpulan.** Dengan sekitar 80 chat per dua minggu, perubahan beberapa poin tidak bisa dibedakan dari kebetulan. Angka dua minggu hanya dipakai sebagai pemeriksaan awal; Dina baru memutuskan setelah empat minggu, dengan membaca ulang chat, bukan hanya persentase.
 
 ## 1.15 Studi Kasus
 
@@ -588,6 +603,7 @@ Dengan tiga orang, hampir 667 pertemuan dalam 13 minggu berarti sekitar 51 perte
 | Growth loop | Rangkaian yang hasilnya menjadi masukan putaran berikutnya |
 | Faktor putaran | Jumlah pelanggan tambahan yang dihasilkan tiap pelanggan |
 | Pipeline tertimbang | Nilai peluang terbuka dikali peluang menangnya |
+| Rekonsiliasi | Mencocokkan angka corong dengan catatan uang atau pesanan |
 | Pola gelap | Rancangan yang mengelabui atau mendesak pengguna |
 
 ## Soal Latihan
@@ -630,4 +646,4 @@ Kalau usahamu belum punya cukup orang baru, pakai data tiga bulan terakhir dari 
 - Alistair Croll dan Benjamin Yoskovitz, *Lean Analytics*. Memilih metrik menurut jenis usaha dan tahapnya.
 - Sean Ellis dan Morgan Brown, *Hacking Growth*. Proses uji pertumbuhan yang berulang; baca dengan kritis untuk usaha kecil.
 - Gabriel Weinberg dan Justin Mares, *Traction*. Cara menguji kanal akuisisi satu per satu.
-- Dave Kellogg, Mark Roberge, atau penulis penjualan lain layak dibaca bila kamu masuk ke penjualan berproses panjang; untuk buku, Mark Roberge, *The Sales Acceleration Formula*.
+- Mark Roberge, *The Sales Acceleration Formula*. Membaca bila kamu masuk ke penjualan berproses panjang dengan tahap yang perlu diukur.
