@@ -22,7 +22,7 @@ Ada satu kebiasaan yang perlu kamu bawa: tulis dugaanmu sebelum membuka data. Ka
 
 ## 3.1 Dari Daftar Pertanyaan ke Dugaan
 
-Bayangkan Dina diminta ayahnya mencari tahu mengapa laba Pelita Jaya menipis padahal pesanan ramai. Dina sudah membuat issue tree seperti di bab 2: laba turun bisa karena pendapatan turun atau biaya naik; biaya bisa bahan, upah, atau biaya tetap; dan seterusnya. Pohonnya rapi, dengan dua belas ujung cabang.
+Bayangkan Dina diminta ayahnya mencari tahu mengapa laba Pelita Jaya menipis padahal pesanan ramai. Dina sudah membuat issue tree seperti di bab 2: laba turun bisa karena jumlah terjual, harga jual, biaya variabel per lilin, atau biaya tetap; biaya variabel bisa bahan atau upah; dan seterusnya. Pohonnya rapi, dengan dua belas ujung cabang.
 
 Sekarang apa? Cara pertama adalah mengerjakan semuanya: kumpulkan seluruh nota dua tahun, ketik ulang, buat tabel untuk setiap cabang, lalu berharap jawabannya muncul sendiri. Cara ini sering disebut "merebus seluruh lautan". Ia terasa rajin, tetapi biasanya berakhir dengan setumpuk tabel dan tidak ada kesimpulan, karena tidak ada tabel yang dibuat untuk menjawab pertanyaan tertentu.
 

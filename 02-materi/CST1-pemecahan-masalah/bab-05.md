@@ -401,7 +401,7 @@ Hasilnya dicatat apa adanya, termasuk dua kasus yang tidak bisa ditentukan. Keya
 Data bisa dikumpulkan tanpa akhir. Berhentilah bila salah satu benar:
 
 - Tambahan data kemungkinan besar tidak mengubah keputusan.
-- Beberapa sumber atau wawancara berturut-turut tidak memberi penjelasan baru.
+- Beberapa sumber atau wawancara berturut-turut tidak memberi penjelasan baru (sering disebut saturasi).
 - Biaya mengumpulkan lebih besar daripada kerugian bila keputusan sedikit keliru.
 - Keputusan bisa dibalik dengan murah, sehingga mencoba langsung lebih informatif daripada meneliti.
 
@@ -428,7 +428,7 @@ Misalnya Dina menilai peluang data jadwal cetak mengubah keputusan pembelian cet
 
 ## 5.13 Studi Kasus
 
-### Kasus 1: Pelita Jaya dan sebelas pesanan terlambat
+### Kasus 1: Pelita Jaya dan dua belas pesanan terlambat
 
 Dina menyalin 40 pesanan bertanggal janji antara September dan November. Dua belas terlambat, atau 30 persen. Untuk setiap yang terlambat ia menelusuri nota, riwayat pesan, dan bertanya pada orang yang terlibat. Penyebab utama yang dapat dibuktikan:
 
