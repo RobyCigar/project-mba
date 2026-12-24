@@ -40,9 +40,9 @@ Buku Pabrik baru benar-benar lengkap setelah diisi dengan data dari pabrik (hasi
 
 ## Status per 2026-12-24
 
-**Lengkap (bab, kunci, ujian):** PRE1-PRE3 (5 bab), C01-C12, OPS1-OPS4, FAM1, AIM1-AIM4 (10 bab), ENT1-ENT4 (8 bab), FIN1-FIN4 (8 bab), TEC1-TEC4 (8 bab).
+**Lengkap (bab, kunci, ujian):** PRE1-PRE3 (5 bab), C01-C12, OPS1-OPS4, FAM1, AIM1-AIM4 (10 bab), ENT1-ENT4 (8 bab), FIN1-FIN4 (8 bab), TEC1-TEC4 (8 bab), MKT1-MKT4 (8 bab).
 
-**Belum ditulis:** MKT1-MKT4, HRO1-HRO4, CST1-CST4 (12 matkul, masing-masing 8 bab, kunci, ujian) dan buku panduan CAP.
+**Belum ditulis:** HRO1-HRO4, CST1-CST4 (8 matkul, masing-masing 8 bab, kunci, ujian) dan buku panduan CAP.
 
 **Lain-lain:** `03-buku-pabrik/` sudah ada sebagai draf; isinya menunggu wawancara dan pengamatan di pabrik.
 
@@ -89,3 +89,4 @@ Saat pembaca mengirim jawaban: nilai dengan kunci dan rubrik, tunjukkan langkah 
 - FIN2 ditulis dan direview oleh subagent; hitungan dicek dengan Python (tidak setiap angka kecil), teks belum dibaca orang, PDF belum dibangun. Fakta kasus perusahaan sebagian besar dari ingatan (Carillion dicek lewat pencarian web).
 - FIN3 dan FIN4 ditulis dan direview oleh subagent; hitungan dicek dengan Python (tidak setiap angka kecil), teks belum dibaca orang, PDF belum dibangun. Atribusi penelitian, kasus, dan judul bacaan sebagian besar dari ingatan.
 - TEC1-TEC4 ditulis dan direview oleh subagent; hitungan dicek dengan Python atau manual (tidak setiap angka kecil), teks belum dibaca orang, PDF belum dibangun. Atribusi kerangka dan judul bacaan sebagian besar dari ingatan.
+- MKT1-MKT4 ditulis dan direview oleh subagent; hitungan dicek dengan Python atau manual (tidak setiap angka kecil), teks belum dibaca orang, PDF belum dibangun. Atribusi teori dan judul bacaan sebagian besar dari ingatan.
