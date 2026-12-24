@@ -40,14 +40,14 @@ Buku Pabrik baru benar-benar lengkap setelah diisi dengan data dari pabrik (hasi
 
 ## Status per 2026-12-24
 
-**Lengkap (bab, kunci, ujian):** PRE1-PRE3 (5 bab), C01-C12, OPS1-OPS4, FAM1, AIM1-AIM4 (10 bab), ENT1-ENT3 (8 bab).
+**Lengkap (bab, kunci, ujian):** PRE1-PRE3 (5 bab), C01-C12, OPS1-OPS4, FAM1, AIM1-AIM4 (10 bab), ENT1-ENT4 (8 bab).
 
-**Belum ditulis:** ENT4, FIN1-FIN4, MKT1-MKT4, TEC1-TEC4, HRO1-HRO4, CST1-CST4 (21 matkul, masing-masing 8 bab, kunci, ujian) dan buku panduan CAP.
+**Belum ditulis:** FIN1-FIN4, MKT1-MKT4, TEC1-TEC4, HRO1-HRO4, CST1-CST4 (20 matkul, masing-masing 8 bab, kunci, ujian) dan buku panduan CAP.
 
 **Lain-lain:** `03-buku-pabrik/` sudah ada sebagai draf; isinya menunggu wawancara dan pengamatan di pabrik.
 
 ## Keputusan yang sudah disepakati
-- Urutan: ENT2, ENT3 (keduanya selesai), ENT4, lalu pilihan lain, lalu CAP. Pilihan pembaca: **lengkap, bertahap**.
+- Urutan: ENT2, ENT3, ENT4 (ketiganya selesai), lalu pilihan lain, lalu CAP. Pilihan pembaca: **lengkap, bertahap**.
 - Panjang bab 6.000-8.000 kata, kunci 700-1.500 kata (matkul pilihan 8 bab).
 - Nama folder: `02-materi/KODE-slug/`. Slug yang direncanakan:
   - ENT4 `venture-exit`
@@ -84,3 +84,4 @@ Saat pembaca mengirim jawaban: nilai dengan kunci dan rubrik, tunjukkan langkah 
 - PDF ENT2 dan ENT3 di `pdf/` tertinggal dari file Markdown terbaru (ENT2 bab 5 ditulis ulang, bab 6-8 dan ujian baru; `wkhtmltopdf` belum ada di mesin yang menulisnya).
 - ENT2 bab 5-8, kunci, dan ujian belum dibaca ulang; hitungan utamanya dicek dengan Python, tidak semuanya.
 - ENT3 (bab, kunci, ujian) belum dibaca ulang utuh; hitungan utamanya dicek dengan Python, tidak semuanya. Banyak subbab ditambahkan belakangan, jadi periksa pengulangan dan urutannya. Bab dengan `wc -w` sekitar 6.000 termasuk simbol tabel.
+- ENT4 (bab, kunci, ujian) belum dibaca ulang utuh dan PDF-nya belum dibangun; hitungan utamanya dicek dengan Python, tidak semuanya. Bab diperpanjang bertahap, jadi periksa pengulangan dan urutan subbab. Panjang bab sekitar 5.500-5.800 menurut `wc -w`, di bawah target 6.000-8.000 kata.
