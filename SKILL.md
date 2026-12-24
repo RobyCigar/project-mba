@@ -16,6 +16,21 @@ Materi setara MBA untuk satu pembaca yang memilih belajar mandiri, ditulis berta
 - Waktu belajar 8-10 jam per minggu, jalur wajib sekitar 2 tahun.
 - Ngobrol pakai bahasa Indonesia santai ("gw/lu"). Materi pakai "kamu".
 
+## WAJIB LENGKAP
+
+Permintaan pembaca: **semua materi di silabus harus lengkap, tidak boleh ada yang terlewat, diringkas, atau dilewati**, termasuk semua konsentrasi pilihan dan CAP. "Pilihan" artinya pembaca boleh tidak mengambilnya, bukan boleh tidak ditulis.
+
+Selesai berarti:
+1. Semua mata kuliah di kedua file silabus punya semua bab (sesuai tabelnya), kunci tiap bab, `ujian.md`, dan `ujian-kunci.md`.
+2. Tiap bab 6.000-8.000 kata dan mencakup semua poin kolom "Yang dipelajari".
+3. CAP punya 3 bab panduan yang mencakup semua tahapan di silabus.
+4. PDF dibangun ulang dan sesuai Markdown terbaru.
+5. `python3 _build/audit.py` selesai tanpa kekurangan.
+
+Jalankan `python3 _build/audit.py` sebelum mulai dan sebelum bilang selesai. Skrip itu hanya mengecek keberadaan file dan jumlah kata, bukan mutu atau cakupan isi.
+
+Buku Pabrik baru benar-benar lengkap setelah diisi dengan data dari pabrik (hasil wawancara dan pengamatan pembaca). Jangan diisi dengan karangan.
+
 ## Baca dulu
 1. `00-panduan/panduan-penulisan.md`: pembaca, gaya, format Markdown, kode mata kuliah.
 2. `00-panduan/aturan-produksi.md`: struktur bab, panjang, penamaan file, contoh usaha.
