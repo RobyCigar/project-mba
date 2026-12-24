@@ -15,7 +15,7 @@ Pemilik memutuskan repo tetap publik (2026-12-24). Jangan menaruh resep, takaran
 | CST2 strategi lanjutan | Lengkap dan sudah direview |
 | CST3 komunikasi eksekutif | Lengkap dan sudah direview |
 | CST4 praktik konsultasi | Lengkap dan sudah direview |
-| CAP capstone | Belum ditulis |
+| CAP capstone | Lengkap: 3 bab panduan, template, dan rubrik |
 
 ## Langkah berikutnya
 1. HRO3: review bab 1-4 dan 5-8 (`_build/brief-agen/review.md`). Sebagian file mungkin sudah diedit sebagian. Hitungan bab 1-2 belum dicek dengan Python. Ujiannya disusun dari judul subbab dan rangkuman saja.
