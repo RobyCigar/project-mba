@@ -18,11 +18,10 @@ Pemilik memutuskan repo tetap publik (2026-12-24). Jangan menaruh resep, takaran
 | CAP capstone | Lengkap: 3 bab panduan, template, dan rubrik |
 
 ## Langkah berikutnya
-1. HRO3: review bab 1-4 dan 5-8 (`_build/brief-agen/review.md`). Sebagian file mungkin sudah diedit sebagian. Hitungan bab 1-2 belum dicek dengan Python. Ujiannya disusun dari judul subbab dan rangkuman saja.
-2. CST1: baca bab-03 dan bab-05 yang sudah ada, lalu tulis kunci bab-05 dan bab 1, 2, 4, 6, 7, 8 beserta kunci, ujian, dan review.
-3. HRO4, CST2-CST4: brief ada di `_build/brief-agen/`.
-4. CAP: folder `02-materi/CAP-capstone/`, 3 bab panduan, template, rubrik, tanpa kunci dan ujian. Sumber: bagian Capstone di `01-silabus/silabus-konsentrasi.md`.
-5. Audit akhir (`_build/audit.py`), perbarui `SKILL.md` dan `README.md`, commit.
+Semua mata kuliah di silabus sudah ada dan PDF sudah dibangun. Sisa opsional:
+1. Sebagian bab di bawah target 6.000 kata (semua di atas 5.500), terutama ENT4 dan C08 bab 4. Cek dengan `_build/cek_matkul.py`.
+2. Verifikasi judul bacaan, atribusi teori, dan kasus perusahaan ke sumbernya.
+3. Baca ulang materi lama untuk paragraf berulang atau salah tempat; yang persis sama di C04, C06, C07, C08 sudah dihapus.
 
 ## Cara kerja yang dipakai
 Per matkul: 4 agent penulis (2 bab per agent), lalu 1 agent ujian dan 2 agent reviewer (4 bab per agent), lalu `python _build/cek_matkul.py 02-materi/FOLDER` dan satu commit. Pemakaian token kira-kira 1,1 juta per matkul; pembaca sensitif soal pemakaian, jadi sebutkan ukurannya sebelum mulai.
@@ -31,7 +30,7 @@ Per matkul: 4 agent penulis (2 bab per agent), lalu 1 agent ujian dan 2 agent re
 Pelita Jaya: Pak Hasan (pemilik), Dina (anak, administrasi), Bu Tini, Pak Joko, Wati. C08 dan beberapa bab HRO2 juga memakai Mbak Rini, dan C08 memakai Mas Dedi. Studio Kanvas: Raka (product manager, pemegang rilis), Bayu (pengembang), Sinta (desain/konten).
 
 ## Belum diverifikasi
-- Belum ada orang yang membaca materi baru. PDF belum dibangun (butuh `wkhtmltopdf`).
+- Belum ada orang yang membaca materi baru. PDF dibangun 2026-12-24 (butuh `wkhtmltopdf`), tampilannya belum diperiksa satu per satu.
 - Judul bacaan, atribusi teori, dan kasus perusahaan sebagian besar dari ingatan model.
 - Hukum, pajak, aturan platform hanya ditandai "cek aturan terbaru".
 - Sebagian review mengecek angka secara manual; rujukan antar mata kuliah umumnya hanya dicocokkan lewat judul.

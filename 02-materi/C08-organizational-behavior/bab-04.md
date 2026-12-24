@@ -404,10 +404,6 @@ Perhatikan bahwa penjaga "bonus batal bila ada pelanggaran keselamatan" punya ef
 
 Tentukan di awal syarat menghentikan percobaan, misalnya ada cedera yang terkait dengan kecepatan kerja, data tidak bisa dipercaya, atau konflik yang memburuk. Menghentikan skema dengan penjelasan jujur lebih baik daripada mempertahankannya demi gengsi. Saat berhenti, bayar apa yang sudah menjadi hak menurut aturan yang ditulis.
 
-## 4.10 Contoh Lengkap: Merancang Ulang Pengemasan
-
-Contoh fiktif ini merangkai alat-alat di bab ini tanpa satu rupiah bonus pun. Angka penilaian adalah ilustrasi.
-
 ## Studi Kasus: Bonus Akhir Tahun di Pelita Jaya
 
 Kasus fiktif. Semua angka ilustrasi terpisah.

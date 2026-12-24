@@ -11,8 +11,8 @@ Untuk AI atau orang yang melanjutkan: baca [SKILL.md](SKILL.md).
 | Pre-MBA | PRE1-PRE3, masing-masing 5 bab dan ujian | pdf/PRE*.pdf | Jadi (draf) |
 | Core | C01-C12, masing-masing 10 bab dan ujian | pdf/C*.pdf | Jadi (draf) |
 | Wajib | OPS1-OPS4, FAM1, AIM1-AIM4 | pdf/OPS*.pdf, FAM1*.pdf, AIM*.pdf | Jadi (draf) |
-| Pilihan | ENT1-ENT4 lengkap (PDF ENT2 dan ENT3 belum dibangun ulang, ENT4 belum dibangun); FIN1-FIN4, TEC1-TEC4, dan MKT1-MKT4, HRO1-HRO2 lengkap, PDF belum dibangun | pdf/ENT*.pdf | Sebagian |
-| Belum ditulis | HRO3 (belum direview), HRO4, CST, buku Capstone | - | Ditulis kalau diperlukan |
+| Pilihan | ENT1-ENT4, FIN1-FIN4, MKT1-MKT4, TEC1-TEC4, HRO1-HRO4, CST1-CST4, masing-masing 8 bab dan ujian | pdf/ENT*.pdf, FIN*, MKT*, TEC*, HRO*, CST*.pdf | Jadi (draf) |
+| Capstone | Tiga panduan proyek akhir, template, dan rubrik | pdf/CAP-capstone.pdf | Jadi (draf) |
 | Kunci jawaban | Satu file per mata kuliah | pdf/KODE-kunci-jawaban.pdf | Buka setelah mengerjakan |
 
 ## Mulai dari mana

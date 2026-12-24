@@ -40,9 +40,7 @@ Buku Pabrik baru benar-benar lengkap setelah diisi dengan data dari pabrik (hasi
 
 ## Status per 2026-12-24
 
-**Lengkap (bab, kunci, ujian):** PRE1-PRE3 (5 bab), C01-C12, OPS1-OPS4, FAM1, AIM1-AIM4 (10 bab), ENT1-ENT4 (8 bab), FIN1-FIN4 (8 bab), TEC1-TEC4 (8 bab), MKT1-MKT4 (8 bab), HRO1-HRO2 (8 bab).
-
-**Sebagian:** HRO3 (semua file ada, review belum selesai), CST1 (baru 3 file). **Belum ditulis:** HRO4, CST2-CST4, sisa CST1, dan buku panduan CAP. Rincian serah terima: `HANDOVER.md`.
+**Semua selesai:** PRE1-PRE3, C01-C12, OPS1-OPS4, FAM1, AIM1-AIM4, ENT, FIN, TEC, MKT, HRO, CST (masing-masing bab, kunci, ujian), dan CAP (3 panduan). PDF sudah dibangun. Sisa hanya perbaikan opsional, lihat `HANDOVER.md`.
 
 **Lain-lain:** `03-buku-pabrik/` sudah ada sebagai draf; isinya menunggu wawancara dan pengamatan di pabrik.
 
