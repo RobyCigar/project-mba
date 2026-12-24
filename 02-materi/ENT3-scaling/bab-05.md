@@ -348,6 +348,121 @@ Tetapkan titik periksa di hari 30, 60, dan 90. Di setiap titik tanyakan: apa yan
 
 Kalau waktu pelatih terbatas, rekrut berurutan. Hitung jam pelatihnya. Misalkan bulan pertama butuh 8 jam pendampingan per minggu. Dua orang baru sekaligus bisa berarti 16 jam, atau sekitar 29 persen dari minggu kerja 55 jam. Dari mana jam itu diambil harus dijawab sebelum menandatangani apa pun.
 
+## 5.9 Menulis Uraian Peran
+
+Sebelum mencari orang, tulis satu halaman yang menjawab: mengapa peran ini ada, hasil apa yang diharapkan, pekerjaan mingguan, wewenang, dan cara menilainya. Uraian yang berisi daftar sifat ("rajin, jujur, bisa bekerja dalam tim") tidak membantu memilih siapa pun.
+
+| Bagian | Contoh untuk staf pesanan dan kirim (ilustrasi) |
+|---|---|
+| Alasan ada | Dina menghabiskan 31 jam seminggu untuk packing, antar, dan chat |
+| Hasil 3 bulan | Pesanan tercatat hari itu; salah kirim di bawah 2% |
+| Pekerjaan utama | Catat pesanan, kemas, atur kirim, balas pertanyaan umum |
+| Wewenang | Mengganti barang salah kirim sampai Rp 200.000 |
+| Tidak termasuk | Menentukan harga, memberi tempo, takaran warna |
+| Ukuran | Persentase pesanan tepat jumlah dan tepat waktu |
+| Jam dan tempat | Sesuai kesepakatan tertulis |
+
+Baris "tidak termasuk" mencegah salah paham di kedua pihak. Hasil yang diharapkan juga menjadi bahan percakapan pada masa awal: kalau setelah dua bulan salah kirim masih tinggi, keduanya tahu apa yang dibicarakan.
+
+Uraian peran juga menguji apakah rekrutan memang perlu. Kalau pekerjaan mingguan yang tertulis hanya cukup untuk dua hari, pertimbangkan paruh waktu atau menggabungkannya dengan pekerjaan lain yang serumpun.
+
+## 5.10 Gaji, Kesepakatan, dan Kewajiban
+
+Sepakati secara tertulis sebelum hari pertama: status kerja, masa percobaan bila berlaku, tugas, jam, upah dan tanggal bayar, lembur, cuti, jaminan sosial, kerahasiaan, serta cara mengakhiri. Ketentuan upah minimum, jenis perjanjian kerja, masa percobaan, dan kepesertaan jaminan sosial diatur hukum dan berubah dari waktu ke waktu; **cek aturan terbaru** atau tanya konsultan ketenagakerjaan. Sebutan "freelance" atau "magang" tidak otomatis menghapus kewajiban bila hubungan kerjanya pada kenyataannya seperti karyawan.
+
+Untuk usaha keluarga, tambahkan hal yang sering dibiarkan lisan: apakah anggota keluarga digaji, berapa, dan untuk peran apa. Gaji yang tidak jelas membuat biaya usaha tampak lebih rendah daripada kenyataan dan memicu perselisihan (FAM1).
+
+Jangan menahan dokumen asli seperti ijazah sebagai jaminan, dan jangan menunda upah sebagai cara mengikat orang. Keduanya merusak kepercayaan dan bisa melanggar aturan.
+
+Siapkan anggarannya lebih dari gaji pokok. Contoh (ilustrasi terpisah) untuk gaji Rp 3.000.000 per bulan:
+
+| Komponen | Per bulan (Rp) |
+|---|---|
+| Gaji pokok | 3.000.000 |
+| Jaminan sosial porsi usaha (cek tarif terbaru) | 250.000 |
+| Cadangan tunjangan hari raya (satu bulan dibagi 12) | 250.000 |
+| Alat, makan, atau lainnya | 200.000 |
+| Total perkiraan | 3.700.000 |
+
+Selisih Rp 700.000 per bulan berarti Rp 8,4 juta setahun yang akan mengejutkan bila hanya gaji pokok yang dianggarkan.
+
+## 5.11 Rekrutan Pertama yang Gagal
+
+Sebagian rekrutan tidak berhasil. Yang penting menanganinya dengan adil dan cepat.
+
+Tanda yang perlu dibicarakan sejak dini: hasil jauh dari yang disepakati setelah pendampingan, kesalahan sama berulang, sering tidak hadir tanpa kabar, atau sikap yang merusak kerja orang lain.
+
+Sebelum menyimpulkan bahwa orangnya tidak cocok, periksa usahanya sendiri:
+
+- Apakah harapannya pernah dikatakan dengan jelas?
+- Apakah ada yang mengajarinya?
+- Apakah alat dan informasinya tersedia?
+- Apakah beban yang diminta masuk akal?
+
+Bila semua sudah dipenuhi, lakukan percakapan yang jelas: contoh konkret, perubahan yang diharapkan, bantuan yang diberikan, dan tanggal meninjau. Catat. Bila tetap tidak berhasil, akhiri sesuai perjanjian dan aturan ketenagakerjaan, bayar semua hak, dan jaga martabat orang itu.
+
+Setelah selesai, tinjau proses rekrutmen: di tahap mana tandanya terlewat? Uji kerja yang lebih mirip pekerjaan nyata atau cek referensi biasanya menjadi perbaikan berikutnya.
+
+## 5.12 Di Mana Mencari Orang
+
+Untuk usaha kecil, sumber yang paling sering berhasil adalah dekat: rekomendasi karyawan, pelanggan, tetangga, sekolah kejuruan, dan komunitas. Kelebihannya kepercayaan awal dan biaya rendah. Kelemahannya kelompok yang sempit dan rasa sungkan saat harus menegur atau mengakhiri.
+
+Apa pun sumbernya, pakai penilaian yang sama untuk semua calon: tugas contoh, pertanyaan yang sama, dan catatan. Calon yang dibawa keluarga tetap menjalani uji yang sama. Jangan memakai kriteria yang tidak berkaitan dengan pekerjaan, seperti suku, agama, atau status pernikahan.
+
+Untuk studio software, portofolio dan tugas kecil berbayar memberi gambaran lebih baik daripada daftar teknologi di riwayat hidup. Batasi tugas pada beberapa jam, bayar, dan jangan memakai hasilnya untuk klien tanpa izin.
+
+## 5.13 Studio Kanvas: Urutan Dua Belas Bulan
+
+Contoh penerapan (ilustrasi terpisah). Studio Kanvas berisi Raka, Sinta, dan Bayu, dengan rencana produk konten berbasis AI dan rintisan media.
+
+| Waktu | Tambahan | Pemicu | Bentuk |
+|---|---|---|---|
+| Bulan 1-3 | Bantuan pembukuan | Pencatatan memakan 8 jam pendiri per minggu | Jasa luar |
+| Bulan 4-6 | Penulis konten media | Jadwal terbit meleset tiga minggu dari enam | Freelance per tulisan |
+| Bulan 7-9 | Koordinator proyek dan dukungan | Pertanyaan klien lewat sehari lebih dari lima kali seminggu | Karyawan, setelah uji |
+| Bulan 10-12 | Pengembang kedua | Pendapatan berulang menutup sebagian biayanya dan antrean kerja enam bulan | Karyawan atau kontrak |
+
+Setiap baris punya pemicu yang bisa diamati. Bila pemicu tidak tercapai pada bulannya, rekrutan ditunda. Bila tercapai lebih cepat, ditinjau ulang bersama kas: pemicu pekerjaan saja tidak cukup tanpa dana untuk beberapa bulan masa belajar.
+
+Pertanyaan yang harus dijawab para pendiri sebelum baris pertama: siapa yang akan mengajari dan memeriksa tiap orang, dan dari jam mana waktu itu diambil? Rekrutan tanpa jam pendampingan hampir selalu lebih lambat mandiri dari perkiraan.
+
+## 5.14 Wawancara Terstruktur dan Uji Kerja
+
+Obrolan bebas mudah dimenangkan oleh orang yang pandai bicara. Wawancara terstruktur memakai pertanyaan yang sama untuk semua calon, diambil dari pekerjaan nyata, dengan cara menilai yang ditulis sebelum wawancara.
+
+| Kemampuan | Pertanyaan | Jawaban lemah (1) | Jawaban kuat (4) |
+|---|---|---|---|
+| Teliti | Ceritakan saat kamu menemukan kesalahan sebelum sampai ke pelanggan | Umum, tanpa kejadian | Kejadian jelas, cara menemukan, yang diubah |
+| Jujur soal masalah | Apa yang kamu lakukan bila salah kirim? | Menyembunyikan atau menyalahkan | Memberi tahu segera, menawarkan perbaikan |
+| Mengatur prioritas | Tiga pesanan mendesak sekaligus, apa langkahmu? | Mengerjakan yang datang dulu | Menanyakan tenggat, memberi kabar yang tertunda |
+
+Tambahkan uji kerja pendek yang dibayar atau jelas batasnya, misalnya mengemas sepuluh pesanan dari daftar berisi satu jebakan. Amati caranya bertanya dan memeriksa, bukan hanya kecepatan.
+
+Beri nilai segera setelah bertemu, sebelum mendiskusikan dengan orang lain, supaya pendapat pertama yang terucap tidak menyeret yang lain. Hubungi referensi dengan izin calon dan ajukan pertanyaan konkret: "Pekerjaan apa yang ia pegang, dan dalam hal apa ia perlu dibantu?"
+
+Jelaskan juga keadaan usahamu dengan jujur kepada calon: kecil, peran masih berubah, dan apa yang belum pasti. Orang yang bergabung dengan gambaran yang benar lebih mungkin bertahan.
+
+## 5.15 Mengukur Apakah Rekrutan Berhasil
+
+Tiga bulan sesudahnya, bandingkan dengan alasan semula.
+
+| Ukuran (ilustrasi) | Sebelum | Target | Sesudah 3 bulan |
+|---|---|---|---|
+| Jam Dina untuk packing dan antar | 22 | 6 | 9 |
+| Salah kirim | 5% | 2% | 3% |
+| Jam Dina untuk cari pelanggan | 3 | 12 | 10 |
+| Pelanggan toko baru per bulan | 1 | 4 | 3 |
+
+Hasil ini sebagian berhasil. Jam yang dibebaskan sudah dipakai untuk pekerjaan bernilai, tetapi belum penuh. Pertanyaan lanjutannya: tugas apa yang masih ditahan Dina dan mengapa?
+
+Bila jam bebas tidak pernah berubah menjadi hasil, rekrutan itu hanya menambah biaya, sebaik apa pun orangnya bekerja. Keberhasilan rekrutmen awal dinilai dari dua sisi: apakah orang baru menghasilkan yang diharapkan, dan apakah orang yang dibebaskan benar-benar memakai waktunya untuk yang lebih penting. Tulis keduanya sejak awal agar percakapan tiga bulan kemudian tidak bergantung pada kesan.
+
+Tinjau lagi pada bulan keenam dan kedua belas, karena pekerjaan berubah. Peran yang cocok saat penjualan 300 lusin bisa perlu dipecah saat 900 lusin. Bicarakan perubahan itu dengan orangnya sebelum dijalankan, termasuk apa artinya bagi upah dan jam kerja.
+
+## 5.16 Satu Hal yang Jangan Dilupakan
+
+Rekrutmen mengubah hidup orang yang direkrut. Jangan membuka posisi dari harapan pesanan yang belum pasti tanpa mengatakannya terus terang. Bila kebutuhan mungkin hanya sementara, sebut sejak awal dan buat kesepakatan yang sesuai.
+
 ## Studi Kasus: Pesanan Musiman Pelita Jaya
 
 > Fiktif, angka ilustrasi terpisah.

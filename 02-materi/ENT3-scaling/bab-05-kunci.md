@@ -70,3 +70,9 @@ Contoh urutan: (1) tenaga belanja, antar, dan admin tagihan (bisa paruh waktu at
 ## Catatan Menilai Tugas Lapangan
 
 Periksa: audit waktu nyata (bukan ingatan), ada percobaan tanpa rekrut, biaya penuh lengkap, angka fakta dipisah dari asumsi, skenario buruk dihitung, pemicu terukur, pelatih dan jamnya disebut, dan orang terdampak diajak bicara.
+
+## Catatan Belajar
+
+**Bila kamu banyak salah.** Bangun ulang tabel biaya penuh dan titik impas di spreadsheet, lalu ubah satu asumsi setiap kali: upah, margin kontribusi, dan lama masa belajar. Perhatikan bahwa payback jauh lebih peka terhadap masa belajar dan margin daripada terhadap selisih kecil gaji pokok.
+
+**Untuk kasus.** Nilai tambah diberikan bila jawaban membandingkan minimal dua bentuk tambahan tenaga, menyebut siapa yang akan mengajari, dan mencantumkan pemicu untuk menunda atau membatalkan.

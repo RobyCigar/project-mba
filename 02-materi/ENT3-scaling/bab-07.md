@@ -252,12 +252,155 @@ Urutan tanggap yang masuk akal:
 1. **Hentikan pendarahan.** Tahan pengeluaran yang tidak mendesak, hentikan pesanan baru yang memperparah, dan buat proyeksi kas harian atau mingguan.
 2. **Ceritakan lebih awal.** Beri tahu supplier, pelanggan, dan pemberi pinjaman sebelum mereka mengetahui dari keterlambatan. Tawarkan jadwal yang realistis.
 3. **Lindungi yang pokok.** Upah, keselamatan, dan pelanggan yang menopang usaha.
-4. **Perbaiki akar masalah.** Gunakan pertanyaan "mengapa" berulang sampai sampai pada sebab yang bisa diubah, bukan pada nama orang.
+4. **Perbaiki akar masalah.** Gunakan pertanyaan "mengapa" berulang sampai pada sebab yang bisa diubah, bukan pada nama orang.
 5. **Tinjau setelah reda.** Catat apa tandanya, mengapa terlewat, dan apa yang diubah.
 
 Urusan pajak, kontrak, dan hubungan kerja saat krisis punya konsekuensi hukum. Cek aturan terbaru dan minta pendapat ahli bila perlu.
 
-## 7.7 Studi Kasus
+## 7.7 Proyeksi Kas Tiga Belas Minggu
+
+Saat usaha tumbuh, proyeksi bulanan terlalu kasar: gaji bisa jatuh tempo pada minggu yang sama dengan tagihan bahan, sementara pembayaran pelanggan datang dua minggu kemudian. Alat yang umum dipakai adalah proyeksi kas mingguan sekitar tiga belas minggu ke depan, diperbarui tiap minggu (dasar proyeksi kas ada di ACC1 dan FIN1).
+
+Susunannya sederhana: kas awal, uang masuk yang diharapkan menurut tanggal, uang keluar menurut tanggal, kas akhir. Contoh enam minggu pertama (ilustrasi terpisah, dalam juta rupiah):
+
+| Minggu | Kas awal | Masuk | Keluar | Kas akhir |
+|---|---|---|---|---|
+| 1 | 30 | 18 | 22 | 26 |
+| 2 | 26 | 10 | 20 | 16 |
+| 3 | 16 | 12 | 25 | 3 |
+| 4 | 3 | 15 | 24 | -6 |
+| 5 | -6 | 40 | 18 | 16 |
+| 6 | 16 | 20 | 17 | 19 |
+
+Secara bulanan usaha ini tampak sehat: enam minggu kemudian kas turun dari 30 ke 19 saja. Secara mingguan ia tidak bisa membayar di minggu keempat. Karena diketahui tiga minggu sebelumnya, ada pilihan: menagih lebih awal, meminta uang muka, merundingkan tanggal bayar bahan, menunda pembelian yang tidak mendesak, atau menyiapkan fasilitas pinjaman.
+
+Aturan yang membuatnya berguna:
+
+- Masukkan penerimaan menurut perkiraan **nyata**, bukan tanggal jatuh tempo, bila pelanggan biasa telat.
+- Bandingkan tiap minggu perkiraan dengan kejadian, lalu perbaiki asumsi.
+- Sediakan satu skenario di mana pembayaran terbesar mundur tiga minggu.
+- Tetapkan batas kas minimum, dan tindakan yang dijalankan bila proyeksi menembusnya.
+
+Menunda pembayaran ke pemasok tanpa bicara bukan cara mengelola kas. Hubungi mereka sebelum jatuh tempo dan sepakati jadwal. Upah dan kewajiban pajak tidak diperlakukan sebagai sumber pinjaman.
+
+## 7.8 Berapa Cepat Usaha Bisa Tumbuh dengan Kasnya Sendiri
+
+Setiap tambahan penjualan bulanan membutuhkan modal kerja. Perkiraan kasarnya:
+
+```
+Tambahan modal kerja = tambahan harga pokok per hari x siklus kas (hari)
+```
+
+Bila siklus kas 45 hari dan tiap tambahan Rp 10 juta penjualan membawa harga pokok Rp 6 juta per bulan (Rp 200.000 per hari), dibutuhkan sekitar Rp 9 juta modal tambahan. Margin kotornya Rp 4 juta per bulan. Bila sebagian margin itu habis untuk biaya tambahan dan tersisa Rp 2 juta, butuh sekitar 4,5 bulan untuk mengumpulkan kembali modal yang ditanam.
+
+Kesimpulan praktisnya: dengan margin tipis dan siklus panjang, pertumbuhan cepat hampir pasti butuh dana dari luar. Cara memperbesar batas itu, dari yang biasanya paling murah:
+
+1. Menagih lebih cepat atau meminta uang muka.
+2. Mengurangi persediaan yang lambat bergerak.
+3. Merundingkan tempo pemasok secara terbuka.
+4. Menaikkan margin lewat harga atau biaya.
+5. Baru kemudian pinjaman atau modal, dengan biaya dan risikonya (ENT2, FIN).
+
+## 7.9 Ketergantungan pada Pendiri
+
+Pada masa tumbuh, pendiri sering menjadi bottleneck yang tidak diukur. Semua persetujuan, pertanyaan, dan pelanggan penting lewat satu orang. Gejalanya: pesan menumpuk menunggu jawaban, pekerjaan berhenti saat ia pergi, dan ia sendiri bekerja sampai malam.
+
+Ukur selama seminggu: berapa keputusan diminta, berapa yang sebenarnya bisa diputuskan orang lain dengan aturan yang jelas, dan berapa lama rata-rata orang menunggu.
+
+| Jenis keputusan (ilustrasi, satu minggu) | Jumlah | Bisa dilimpahkan dengan aturan |
+|---|---|---|
+| Potongan harga | 14 | Ya, sampai batas tertentu |
+| Jadwal kirim | 22 | Ya |
+| Pembelian bahan rutin | 9 | Ya |
+| Keluhan pelanggan | 7 | Sebagian |
+| Kontrak atau pinjaman | 1 | Tidak |
+
+Dari 53 keputusan, lebih dari 45 bisa dipindahkan dengan aturan sederhana (bab 4). Pembahasan cara melimpahkan dan peran pendiri ada di bab 6.
+
+Perhatikan juga kesehatan pendiri. Kurang tidur yang berkepanjangan merusak penilaian justru ketika keputusan paling banyak. Jadwalkan hari istirahat, tentukan siapa memegang urusan saat itu, dan cari bantuan bila tekanan sudah mengganggu tidur atau hubungan.
+
+## 7.10 Memimpin Percakapan Saat Krisis
+
+Saat keadaan buruk, orang mengisi kekosongan informasi dengan dugaan terburuk. Komunikasi yang jujur dan teratur menurunkan kepanikan.
+
+Kepada tim: apa yang terjadi, apa yang sudah diketahui dan belum, apa yang dilakukan, apa yang diminta dari mereka, dan kapan kabar berikutnya. Jangan menjanjikan bahwa semuanya aman bila kamu tidak tahu.
+
+Kepada pelanggan yang terdampak: beri tahu sebelum mereka bertanya, sebutkan akibatnya bagi mereka, tawarkan pilihan, dan tepati tanggal baru. Contoh: "Pesanan Ibu yang dijanjikan Jumat akan terlambat. Kami bisa kirim separuh hari Jumat dan sisanya Rabu, atau seluruhnya Rabu. Mana yang lebih membantu?"
+
+Kepada pemasok atau pemberi pinjaman: datang lebih awal dengan angka dan rencana. Orang jauh lebih mau membantu bila diberi tahu dua minggu sebelumnya daripada sehari sesudahnya.
+
+Catat keputusan yang diambil selama krisis, termasuk pengecualian yang diberikan, supaya pengecualian itu tidak diam-diam menjadi aturan baru.
+
+## 7.11 Contoh Terpadu: Delapan Minggu Pemulihan
+
+Lini grosir Pelita Jaya menerima tiga pelanggan besar sekaligus. Pada minggu keempat: kiriman terlambat, warna tidak seragam, dan kas tinggal cukup dua minggu (ilustrasi terpisah).
+
+**Minggu 1: hentikan perdarahan.** Daftar semua pesanan terbuka dan tanggalnya. Pelanggan yang akan terlambat dihubungi. Pesanan baru yang besar ditunda dengan sopan. Proyeksi kas mingguan dibuat.
+
+**Minggu 2: kas.** Dua pelanggan besar diminta membayar sebagian di muka untuk kiriman berikutnya; satu setuju. Jadwal bayar parafin dirundingkan menjadi dua tahap.
+
+**Minggu 3-4: mutu.** Lembar batch dan sampel acuan dipakai untuk semua warna. Batch diulang turun dari 6 menjadi 2 per minggu.
+
+**Minggu 5-6: kapasitas.** Tahap yang membatasi ternyata pengeringan dan ruang simpan, bukan cetak. Rak tambahan dan jadwal dua gelombang menaikkan hasil.
+
+**Minggu 7-8: orang dan aturan.** Jam lembur dikembalikan ke batas wajar, satu tenaga paruh waktu dilatih, dan ditulis aturan: pesanan di atas 30% kapasitas bulanan harus disetujui pemilik setelah melihat proyeksi kas.
+
+Hasilnya tidak ajaib. Satu pelanggan pergi karena dua kali terlambat. Penjualan bulan itu lebih rendah daripada rencana. Tetapi usaha selamat, dan sekarang punya pemicu yang mencegah kejadian serupa. Tinjauan sesudahnya menyimpulkan bahwa masalah sebenarnya muncul sebelum pesanan diterima: tidak ada satu pun yang menghitung kapasitas dan kas sebelum berkata ya.
+
+## 7.12 Uji Sebelum Berkata Ya
+
+Untuk pesanan atau kontrak yang jauh lebih besar dari biasanya, jawab lima pertanyaan secara tertulis:
+
+1. Berapa kapasitas yang dipakai, dan tahap mana yang penuh lebih dulu?
+2. Berapa kas paling rendah selama pesanan itu, dan pada minggu ke berapa?
+3. Apa yang terjadi pada pelanggan lama?
+4. Apa yang terjadi bila pelanggan baru terlambat membayar atau membatalkan?
+5. Siapa yang akan mengerjakan, dan apakah mereka sudah terlatih?
+
+Jawaban yang buruk bukan selalu berarti tolak. Bisa berarti meminta uang muka, mengirim bertahap, atau menerima sebagian. Tawaran yang tidak bisa dipenuhi lebih merusak daripada tawaran yang ditolak dengan jujur.
+
+## 7.13 Meninjau Harga dan Janji Saat Permintaan Melampaui Kapasitas
+
+Ketika pesanan melebihi kemampuan, ada tiga tuas: menambah kapasitas, mengatur antrean, atau mengubah harga. Menambah kapasitas butuh waktu dan uang. Sementara itu dua tuas lain bisa dipakai.
+
+**Mengatur antrean.** Tentukan aturan yang adil dan diumumkan: pelanggan lama dengan jadwal tetap didahulukan, pesanan besar diberi tanggal kirim bertahap, dan batas pemesanan mingguan. Yang merusak adalah menjanjikan tanggal yang sama kepada semua orang.
+
+**Harga.** Permintaan yang terus melebihi kapasitas bisa berarti harga terlalu rendah. Contoh (ilustrasi): kapasitas 2.000 lusin, permintaan 2.600. Kontribusi sekarang Rp 40.000 per lusin, atau Rp 80 juta. Kenaikan harga Rp 5.000 yang menurunkan permintaan menjadi 2.200 masih memenuhi kapasitas:
+
+```
+Kontribusi baru = 2.000 x 45.000 = Rp 90.000.000
+Tambahan        = Rp 10.000.000 per bulan, tanpa menambah kapasitas
+```
+
+Angka penurunan permintaan itu dugaan yang harus diuji. Pertimbangkan hubungan dengan pelanggan lama, beri pemberitahuan cukup, dan hindari kesan memanfaatkan keadaan, terutama untuk barang yang dibutuhkan untuk ibadah atau keadaan darurat.
+
+**Menolak dengan baik.** "Bulan ini kami penuh. Kami bisa janjikan 100 lusin tanggal 5 bulan depan." Jawaban seperti ini menjaga hubungan. Menerima lalu gagal tidak.
+
+## 7.14 Apa yang Dipelajari Sesudah Krisis
+
+Krisis yang lewat tanpa pelajaran akan datang lagi. Dalam dua minggu setelah keadaan tenang, lakukan tinjauan (bab 4) dengan pertanyaan:
+
+- Kapan tanda pertama muncul, dan siapa yang melihatnya?
+- Mengapa tanda itu tidak sampai ke pengambil keputusan atau tidak ditindaklanjuti?
+- Keputusan mana yang membantu dan mana yang memperburuk?
+- Siapa yang menanggung beban berlebih, dan bagaimana memulihkannya?
+- Satu indikator, satu batas, dan satu tindakan apa yang ditambahkan?
+
+Jangan lupa mengakui kerja orang yang menanggung masa sulit, secara nyata: istirahat, pembayaran lembur yang benar, dan ucapan terima kasih yang spesifik. Tim yang merasa diperas akan pergi justru ketika usaha sudah membaik.
+
+Simpan hasil tinjauan bersama dashboard. Sebelum menerima lonjakan berikutnya, bacalah lagi. Ingatan tentang betapa buruknya minggu keempat memudar lebih cepat daripada yang kamu kira, terutama saat tawaran besar berikutnya datang dengan angka yang menggiurkan.
+
+## 7.15 Pertanyaan yang Sering Muncul tentang Krisis Pertumbuhan
+
+**"Usahaku masih kecil. Apakah ini relevan?"** Justru paling relevan. Usaha kecil punya cadangan kas tipis dan sedikit orang pengganti, sehingga satu pesanan besar atau satu orang sakit sudah cukup untuk memicunya.
+
+**"Bukankah menolak pesanan itu membuang rezeki?"** Pesanan yang merusak kas, mutu, dan pelanggan lama bisa mengambil lebih banyak daripada yang diberikan. Sering ada jalan tengah: sebagian, bertahap, atau dengan uang muka.
+
+**"Indikator apa yang dipasang pertama kali?"** Kas minimum pada proyeksi mingguan dan daftar pesanan yang lewat tanggal janji. Keduanya murah dibuat dan cepat memberi tahu bahwa ada yang salah.
+
+**"Siapa yang boleh menyalakan alarm?"** Siapa saja yang melihatnya. Sepakati bahwa orang yang melaporkan masalah lebih awal tidak akan dimarahi, lalu buktikan saat pertama kali terjadi.
+
+## 7.16 Studi Kasus
 
 ### Kasus 1: Pelita Jaya dan kontrak hotel (fiktif)
 
