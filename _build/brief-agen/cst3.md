@@ -1,0 +1,1 @@
+CST3 Komunikasi Eksekutif, folder 02-materi/CST3-komunikasi-eksekutif/. 8 bab: pyramid principle; memo; storyline; visualisasi data; desain slide; presentasi; mengelola stakeholder; fasilitasi. Contoh Pelita Jaya (termasuk bicara dengan Pak Hasan) dan Studio Kanvas. Contoh memo/slide ditulis sebagai teks atau tabel. Rujuk materi lain tanpa mengulang.

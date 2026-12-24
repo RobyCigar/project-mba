@@ -1,0 +1,2 @@
+# Brief review mata kuliah
+Aturan: umum.md di folder yang sama. Kamu reviewer mata segar. Baca utuh bab dan kunci yang ditugaskan, perbaiki langsung dengan Edit: hitung ulang angka dengan Python; soal cocok dengan kunci dan bisa dijawab dari bab; kekeliruan konsep; kontradiksi antarbab; pengulangan isi; klaim fakta terlalu yakin dilunakkan. Bab jangan di bawah 6.000 kata (wc -w), kunci 700-1.500. Hanya ubah file yang ditugaskan, jangan commit. Laporan sangat singkat: jumlah perbaikan, salah hitung, yang meragukan.

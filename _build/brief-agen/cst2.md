@@ -1,0 +1,1 @@
+CST2 Analisis Strategi Lanjutan, folder 02-materi/CST2-strategi-lanjutan/. 8 bab: dinamika industri; platform dan network effect; disrupsi; game theory; skenario; real options; VRIO; keputusan strategis dan pre-mortem. Contoh Pelita Jaya dan Studio Kanvas. Rujuk C10, ENT, FIN tanpa mengulang. Kasus perusahaan nyata: hanya yang kamu yakin, sebut "cek sumbernya".

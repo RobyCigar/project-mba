@@ -1,0 +1,2 @@
+# Brief ujian mata kuliah
+Aturan: umum.md di folder yang sama. Buat hanya ujian.md ("# Ujian Akhir KODE", total 100, 3 jam, A konsep 20, B hitungan/penerapan 40, C kasus 40, rubrik, tanpa syarat lulus tambahan) dan ujian-kunci.md ("# Kunci Ujian Akhir KODE") di folder mata kuliah. Contoh bentuk: 02-materi/FIN2-modal-kerja-treasury/ujian.md dan ujian-kunci.md. Cakup 8 bab (cukup baca judul subbab dan rangkuman), angka/kasus baru, verifikasi hitungan dengan Python. Jangan ubah file lain, jangan commit. Lapor satu dua kalimat.

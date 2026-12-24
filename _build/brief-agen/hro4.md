@@ -1,0 +1,1 @@
+HRO4 Budaya dan Manajemen Perubahan, folder 02-materi/HRO4-budaya-perubahan/. Contoh: Pelita Jaya (Pak Hasan pemilik; Bu Tini, Pak Joko, Wati; Dina) termasuk peralihan generasi, dan Studio Kanvas (Raka, Bayu, Sinta). Rujuk C08, C09, FAM1, HRO1-3, TEC4 bab 7 (adopsi) tanpa mengulang.

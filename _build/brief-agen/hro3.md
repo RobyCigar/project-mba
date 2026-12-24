@@ -1,0 +1,1 @@
+HRO3 Desain Organisasi, folder 02-materi/HRO3-desain-organisasi/. Contoh: Pelita Jaya (Pak Hasan pemilik; Bu Tini, Pak Joko, Wati; Dina administrasi) dan Studio Kanvas (Raka product manager dan pemegang rilis, Bayu pengembang, Sinta desain/konten). Rujuk C08, C09, C10, HRO1, HRO2, TEC3, OPS tanpa mengulang. AI: jangan janji kemampuan alat; "cek yang terbaru".
