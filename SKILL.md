@@ -40,9 +40,9 @@ Buku Pabrik baru benar-benar lengkap setelah diisi dengan data dari pabrik (hasi
 
 ## Status per 2026-12-24
 
-**Lengkap (bab, kunci, ujian):** PRE1-PRE3 (5 bab), C01-C12, OPS1-OPS4, FAM1, AIM1-AIM4 (10 bab), ENT1-ENT4 (8 bab).
+**Lengkap (bab, kunci, ujian):** PRE1-PRE3 (5 bab), C01-C12, OPS1-OPS4, FAM1, AIM1-AIM4 (10 bab), ENT1-ENT4 (8 bab), FIN1 (8 bab).
 
-**Belum ditulis:** FIN1-FIN4, MKT1-MKT4, TEC1-TEC4, HRO1-HRO4, CST1-CST4 (20 matkul, masing-masing 8 bab, kunci, ujian) dan buku panduan CAP.
+**Belum ditulis:** FIN2-FIN4, MKT1-MKT4, TEC1-TEC4, HRO1-HRO4, CST1-CST4 (19 matkul, masing-masing 8 bab, kunci, ujian) dan buku panduan CAP.
 
 **Lain-lain:** `03-buku-pabrik/` sudah ada sebagai draf; isinya menunggu wawancara dan pengamatan di pabrik.
 
@@ -85,3 +85,4 @@ Saat pembaca mengirim jawaban: nilai dengan kunci dan rubrik, tunjukkan langkah 
 - ENT2 bab 5-8, kunci, dan ujian belum dibaca ulang; hitungan utamanya dicek dengan Python, tidak semuanya.
 - ENT3 (bab, kunci, ujian) belum dibaca ulang utuh; hitungan utamanya dicek dengan Python, tidak semuanya. Banyak subbab ditambahkan belakangan, jadi periksa pengulangan dan urutannya. Bab dengan `wc -w` sekitar 6.000 termasuk simbol tabel.
 - ENT4 (bab, kunci, ujian) belum dibaca ulang utuh dan PDF-nya belum dibangun; hitungan utamanya dicek dengan Python, tidak semuanya. Bab diperpanjang bertahap, jadi periksa pengulangan dan urutan subbab. Panjang bab sekitar 5.500-5.800 menurut `wc -w`, di bawah target 6.000-8.000 kata.
+- FIN1 ditulis dan direview oleh subagent; hitungan dicek dengan Python (tidak setiap angka kecil), teks belum dibaca orang, PDF belum dibangun. Fakta kasus perusahaan sebagian besar dari ingatan (Luckin, Altman, Beneish dicek lewat web).
