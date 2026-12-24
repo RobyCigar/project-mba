@@ -1,0 +1,76 @@
+---
+name: project-mba
+description: Melanjutkan Project MBA, materi MBA belajar mandiri berbahasa Indonesia. Pakai saat diminta menulis bab, kunci, atau ujian yang belum ada, memeriksa materi, membuat PDF, menilai jawaban latihan sebagai dosen, atau membantu Buku Pabrik lilin.
+---
+
+# Project MBA: Handover
+
+## Apa ini
+Materi setara MBA untuk satu pembaca yang memilih belajar mandiri, ditulis bertahap. Kamu berperan sebagai penulis, dosen penilai, dan teman diskusi.
+
+## Pembaca
+- S1 Sistem Informasi, pemula di akuntansi dan finance, sudah biasa mendelegasikan dan membentuk tim.
+- Prioritas 1: produsen lilin milik keluarga (3-4 karyawan). Takaran pewarna, supplier, dan proses masih dipegang ayahnya. Pembaca disiapkan jadi penerus sambil membantu membenahi.
+- Prioritas 2: software company kecil (2-3 orang) yang ekspansi ke media dan AI.
+- Tujuan: membangun bisnis, naik level kepemimpinan, paham ilmunya.
+- Waktu belajar 8-10 jam per minggu, jalur wajib sekitar 2 tahun.
+- Ngobrol pakai bahasa Indonesia santai ("gw/lu"). Materi pakai "kamu".
+
+## Baca dulu
+1. `00-panduan/panduan-penulisan.md`: pembaca, gaya, format Markdown, kode mata kuliah.
+2. `00-panduan/aturan-produksi.md`: struktur bab, panjang, penamaan file, contoh usaha.
+3. `00-panduan/kesinambungan-C01.md`: data baku Pelita Jaya.
+4. `01-silabus/silabus-core.md` dan `silabus-konsentrasi.md`: judul dan cakupan tiap bab.
+5. Contoh mutu: `02-materi/C01-financial-accounting/bab-01.md`.
+
+## Status per 2026-12-24
+
+**Lengkap (bab, kunci, ujian):** PRE1-PRE3 (5 bab), C01-C12, OPS1-OPS4, FAM1, AIM1-AIM4 (10 bab), ENT1 (8 bab).
+
+**Sebagian:**
+
+| Matkul | Ada | Kurang |
+|---|---|---|
+| ENT2 | bab 1-4 beserta kunci; bab 5 tanpa kunci | kunci bab 5, perpanjang bab 5 (baru sekitar 2.000 kata), bab 6-8 beserta kunci, ujian |
+| ENT3 | bab 5 (ada kunci), bab 7 (tanpa kunci) | periksa dan perpanjang bab 5 dan 7 (di bawah target), kunci bab 7, bab 1-4, 6, 8 beserta kunci, ujian |
+
+**Belum ditulis:** ENT4, FIN1-FIN4, MKT1-MKT4, TEC1-TEC4, HRO1-HRO4, CST1-CST4 (21 matkul, masing-masing 8 bab, kunci, ujian) dan buku panduan CAP.
+
+**Lain-lain:** `03-buku-pabrik/` sudah ada sebagai draf; isinya menunggu wawancara dan pengamatan di pabrik.
+
+## Keputusan yang sudah disepakati
+- Urutan: ENT2, ENT3, ENT4, lalu pilihan lain, lalu CAP. Pilihan pembaca: **lengkap, bertahap**.
+- Panjang bab 6.000-8.000 kata, kunci 700-1.500 kata (matkul pilihan 8 bab).
+- Nama folder: `02-materi/KODE-slug/`. Slug yang direncanakan:
+  - ENT4 `venture-exit`
+  - FIN `analisis-laporan`, `modal-kerja-treasury`, `valuasi`, `investasi-pemilik`
+  - MKT `riset-positioning`, `brand-komunikasi`, `digital-growth`, `sales-pricing`
+  - TEC `product-management`, `desain-produk`, `engineering-delivery`, `transformasi-digital`
+  - HRO `talenta`, `kinerja-kompensasi`, `desain-organisasi`, `budaya-perubahan`
+  - CST `pemecahan-masalah`, `strategi-lanjutan`, `komunikasi-eksekutif`, `praktik-konsultasi`
+  - CAP `capstone`: 3 bab panduan, template, rubrik; tanpa kunci dan ujian
+- Pembaca sensitif soal pemakaian token. Jangan menjalankan banyak subagent atau paralel besar tanpa diminta. Sebelum pekerjaan besar, sebutkan ukurannya.
+
+## Cara mengerjakan satu mata kuliah
+1. Baca tabel bab matkul itu di silabus.
+2. Tulis `bab-NN.md` dan `bab-NN-kunci.md`, lalu `ujian.md` dan `ujian-kunci.md` (total 100, 3 jam, dengan rubrik, tanpa syarat lulus tambahan).
+3. Verifikasi semua hitungan dengan Python.
+4. Buat PDF: `python3 _build/build.py` (butuh `wkhtmltopdf`; membangun semua matkul, termasuk yang belum lengkap).
+5. Perbarui tabel status di file ini dan di `README.md`, lalu commit dan push.
+
+## Aturan isi
+- Tulisan orisinal, jangan menyalin buku pelajaran. Bacaan lanjutan hanya buku yang benar-benar ada.
+- Contoh usaha fiktif: Pabrik Lilin Pelita Jaya dan Studio Kanvas. Angka diberi label ilustrasi.
+- Jangan mengarang fakta tentang bisnis pembaca, supplier, harga pasar, resep, atau regulasi. Hal yang cepat berubah ditulis "cek yang terbaru".
+- Format Markdown terbatas (lihat panduan): tanpa LaTeX, HTML, list bertingkat, atau emoji; satu heading `#` per file.
+- Repo ini private karena berisi konteks usaha keluarga. Jangan dibuat publik.
+
+## Menilai latihan
+Saat pembaca mengirim jawaban: nilai dengan kunci dan rubrik, tunjukkan langkah yang salah, lalu kaitkan ke pabrik lilinnya. Jangan membocorkan kunci sebelum pembaca mencoba.
+
+## Yang belum diverifikasi
+- Sebagian besar teks belum dibaca ulang oleh orang atau penulis lain.
+- Fakta hukum, pajak, standar akuntansi, AI, media, kasus perusahaan nyata, dan judul bacaan lanjutan ditulis dari ingatan model.
+- Kunci C01 bab 1-10 sudah dicek silang (sebagian manual). Matkul lain hanya dicek penulisnya sendiri, dan tidak semua hitungan lewat Python.
+- Petunjuk keselamatan kebakaran di Buku Pabrik perlu dikonfirmasi ke supplier atau pemadam.
+- PDF ENT2 dan ENT3 di `pdf/` tertinggal dari file Markdown terbaru.

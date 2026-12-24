@@ -1,5 +1,7 @@
 # Project MBA
 
+Untuk AI atau orang yang melanjutkan: baca [SKILL.md](SKILL.md).
+
 ## Daftar Isi Induk
 
 | Bagian | Isi | File PDF | Status |
@@ -9,7 +11,7 @@
 | Pre-MBA | PRE1-PRE3, masing-masing 5 bab dan ujian | pdf/PRE*.pdf | Jadi (draf) |
 | Core | C01-C12, masing-masing 10 bab dan ujian | pdf/C*.pdf | Jadi (draf) |
 | Wajib | OPS1-OPS4, FAM1, AIM1-AIM4 | pdf/OPS*.pdf, FAM1*.pdf, AIM*.pdf | Jadi (draf) |
-| Pilihan | ENT1 lengkap; ENT2 4 bab; ENT3 2 bab | pdf/ENT*.pdf | Sebagian |
+| Pilihan | ENT1 lengkap; ENT2 bab 1-5; ENT3 bab 5 dan 7 | pdf/ENT*.pdf | Sebagian |
 | Belum ditulis | ENT4, sisa ENT2-ENT3, FIN, MKT, TEC, HRO, CST, buku Capstone | - | Ditulis kalau diperlukan |
 | Kunci jawaban | Satu file per mata kuliah | pdf/KODE-kunci-jawaban.pdf | Buka setelah mengerjakan |
 
