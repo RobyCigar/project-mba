@@ -89,7 +89,7 @@ Nama adalah bagian identitas yang paling mahal diganti. Kalau usahamu sudah puny
 
 | Jenis | Cara kerja | Kelebihan | Kelemahan |
 |---|---|---|---|
-| Deskriptif | Menyebut apa yang dijual | Langsung dipahami | Sulit dibedakan dan dilindungi |
+| Deskriptif | Menyebut apa yang dijual | Langsung dipahami; hemat penjelasan | Sulit dibedakan dan dilindungi; bisa membatasi perluasan |
 | Sugestif | Memberi kesan tanpa menyebut | Membayangkan manfaat | Perlu sedikit penjelasan |
 | Arbitrer | Kata biasa yang tidak terkait | Khas | Butuh waktu membangun arti |
 | Ciptaan | Kata baru | Mudah dibedakan | Perlu diajarkan cara ejaan dan artinya |
@@ -132,7 +132,7 @@ Selisihnya kecil. Coba ubah bobot: diucapkan 15%, bidang 15%, khas 30%, perlindu
 A = 3,20    B = 3,90    C = 4,30
 ```
 
-Pelajarannya: skor tidak memilih untukmu. Ia memperlihatkan asumsi yang menentukan. Kalau peringkat berubah hanya karena sedikit mengubah bobot, keputusanmu bergantung pada apa yang kamu anggap penting, dan itu layak dibicarakan terbuka. Kriteria yang bersifat syarat mutlak, misalnya makna buruk atau nama yang sudah dipakai pihak lain, jangan diberi skor; jadikan gugur.
+Urutannya tetap C, B, A, tetapi jarak C dan A melebar dari 0,15 menjadi 1,10. Pelajarannya: skor tidak memilih untukmu. Ia memperlihatkan asumsi yang menentukan. Kalau jarak atau peringkat banyak berubah hanya karena mengubah bobot, keputusanmu bergantung pada apa yang kamu anggap penting, dan itu layak dibicarakan terbuka. Kriteria yang bersifat syarat mutlak, misalnya makna buruk atau nama yang sudah dipakai pihak lain, jangan diberi skor; jadikan gugur.
 
 Sebelum membaca angka skor, periksa juga apakah penilai memahami tiap kriteria sama. "Khas" bagi satu orang berarti terdengar unik, bagi orang lain berarti belum dipakai pesaing. Tulis satu kalimat definisi untuk tiap kriteria, minta dua orang menilai terpisah, lalu bicarakan hanya angka yang selisihnya dua poin atau lebih. Perbedaan itu sering membuka asumsi yang tidak pernah diucapkan, misalnya apakah nama harus cocok untuk produk yang belum ada.
 
@@ -396,9 +396,9 @@ Habis dalam     = 4.000 / 500 = 8 bulan
 
 Tiga pilihan:
 
-| Pilihan | Biaya tambahan | Akibat |
+| Pilihan | Biaya atau kerugian | Akibat |
 |---|---|---|
-| Buang stok lama dan ganti sekarang | 3.600.000 hilang | Seragam segera |
+| Buang stok lama dan ganti sekarang | Stok senilai 3.600.000 terbuang, pengganti harus dibeli lebih awal | Seragam segera |
 | Tempel stiker pada stok lama, Rp150 per dus | 600.000 ditambah waktu | Seragam cukup cepat, tampilan bisa kurang rapi |
 | Habiskan dulu, lalu ganti | 0 tambahan | Dua tampilan beredar 8 bulan |
 

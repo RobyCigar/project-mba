@@ -73,8 +73,8 @@ Kebocoran terbesar secara persentase ada pada pertimbangan ke preferensi (52%). 
 Kalau konversi setiap tahap tetap, menambah kesadaran dari 60 menjadi 75 toko memberi:
 
 ```
-Pembeli lama = 100 x 0,60 x 0,70 x 0,643 x 0,519 x 0,857 = sekitar 12
-Pembeli baru = 75 x (12 / 60) = 15
+Pembeli sekarang      = 100 x 0,60 x 0,70 x 0,643 x 0,519 x 0,857 = sekitar 12
+Pembeli bila sadar 75 = 75 x (12 / 60) = 15
 ```
 
 Asumsi "konversi tetap" sering tidak benar, karena orang yang baru dicapai biasanya kurang dekat dengan kategorimu. Perlakukan 15 sebagai batas atas yang optimistis.
@@ -408,7 +408,7 @@ Jadwalkan satu pertemuan 45 menit setelah setiap gelombang, dihadiri orang yang 
 
 ### Biaya pengukuran
 
-Angka ilustrasi: survei 80 toko, masing-masing 10 menit plus 10 menit perjalanan dan pencatatan, total 80 x 20 = 1.600 menit, sekitar 27 jam. Ditambah 4 jam menyiapkan dan 4 jam mengolah, total sekitar 35 jam. Dengan 8 sampai 10 jam belajar per minggu dan tim yang sibuk, dua gelombang setahun masih masuk akal, survei bulanan tidak. Bila terlalu berat, kurangi jumlah pertanyaan, bukan konsistensinya.
+Angka ilustrasi: survei 80 toko, masing-masing 10 menit plus 10 menit perjalanan dan pencatatan, total 80 x 20 = 1.600 menit, sekitar 27 jam. Ditambah 4 jam menyiapkan dan 4 jam mengolah, total sekitar 35 jam. Untuk tim yang sibuk, dua gelombang setahun masih masuk akal, survei bulanan tidak. Bila terlalu berat, kurangi jumlah pertanyaan, bukan konsistensinya.
 
 ## 8.12 Mengolah dan Melaporkan Hasil
 

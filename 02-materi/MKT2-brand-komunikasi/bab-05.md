@@ -233,13 +233,13 @@ Pelita Jaya menetapkan Rp3.000.000 dan 40 jam per bulan (ilustrasi).
 | Pendukung | 20% | 600.000 | 8 | Label dus, lembar spesifikasi |
 | Uji | 10% | 300.000 | 4 | Iklan kecil untuk jasa dekorasi |
 
-Jam diperlakukan sama seriusnya dengan uang. Empat puluh jam sebulan adalah seminggu kerja penuh satu orang. Kalau Dina hanya punya 8 sampai 10 jam per minggu untuk belajar dan usaha, ia tidak bisa mengerjakan semuanya sendiri. Sebagian harus dipegang orang lain, atau rencananya dikecilkan.
+Jam diperlakukan sama seriusnya dengan uang. Empat puluh jam sebulan adalah seminggu kerja penuh satu orang. Kalau Dina hanya bisa menyisihkan beberapa jam seminggu untuk urusan ini, ia tidak bisa mengerjakan semuanya sendiri. Sebagian harus dipegang orang lain, atau rencananya dikecilkan.
 
 ### Lantai minimum
 
 Membagi terlalu tipis membuat tidak ada kanal yang cukup. Sebuah iklan dengan anggaran sangat kecil mungkin tidak menghasilkan cukup respons untuk dinilai. Kunjungan sekali sebulan ke dua toko tidak membentuk kebiasaan. Untuk tiap kanal, tentukan **lantai** (minimum effective effort): usaha terkecil yang masuk akal agar hasilnya bisa terbaca. Kalau anggaran tidak cukup untuk lantai semua kanal, kurangi jumlah kanalnya, bukan porsi masing-masing.
 
-Cara memperkirakan lantai untuk kanal uji: tentukan berapa respons yang ingin kamu lihat sebelum berani menyimpulkan, misalnya 20, lalu kalikan dengan perkiraan biaya per respons. Dengan perkiraan Rp50.000 per respons, lantainya sekitar Rp1.000.000 untuk seluruh masa uji, bukan per bulan.
+Cara memperkirakan lantai untuk kanal uji: tentukan berapa respons yang ingin kamu lihat sebelum berani menyimpulkan, misalnya 18, lalu kalikan dengan perkiraan biaya per respons. Dengan perkiraan Rp50.000 per respons, lantainya sekitar Rp900.000 untuk seluruh masa uji, bukan per bulan. Dengan porsi uji Rp300.000 sebulan, artinya uji itu perlu berjalan kira-kira tiga bulan.
 
 ### Batas ketergantungan
 
@@ -260,7 +260,7 @@ Studio Kanvas mencoba iklan pencarian dengan empat tingkat anggaran pada bulan b
 
 Pada Rp1.200.000, biaya rata-rata adalah 1.200.000 / 30 = Rp40.000 per respons. Angka itu tampak wajar. Tetapi tiga respons terakhir dibayar Rp100.000 per buah. **Biaya marginal** (tambahan) yang menentukan apakah rupiah berikutnya layak, bukan rata-rata.
 
-Misalkan Raka menghitung bahwa satu respons rata-rata bernilai Rp45.000 baginya (peluang menjadi klien dikali kontribusi yang diharapkan). Tingkat 600.000 masih layak karena tambahan responsnya Rp33.333. Naik ke 900.000 tidak layak karena tambahannya Rp50.000, di atas nilai Rp45.000. Sisa Rp300.000 lebih berguna dipindahkan ke kanal lain.
+Misalkan Raka menghitung bahwa satu respons rata-rata bernilai Rp45.000 baginya (peluang menjadi klien dikali kontribusi yang diharapkan). Tingkat 600.000 masih layak karena tambahan responsnya Rp33.333. Naik ke 900.000 tidak layak karena tambahannya Rp50.000, di atas nilai Rp45.000. Tambahan Rp300.000 itu lebih berguna dipakai di kanal lain.
 
 Hati-hati membandingkan bulan yang berbeda. Musim, hari libur, dan pesaing ikut memengaruhi. Kalau mungkin, ulangi tingkat anggaran dengan urutan berbeda, dan baca hasilnya sebagai bentuk kasar, bukan kurva tepat.
 
@@ -353,10 +353,10 @@ Sebelum mencoba kanal, isi satu kartu.
 |---|---|
 | Hipotesis | Jasa dekorasi di wilayah antar akan meminta contoh warna dari iklan bergambar warna |
 | Sasaran | Pemilik jasa dekorasi |
-| Batas uang dan jam | Rp1.000.000 dan 12 jam, selama enam minggu |
+| Batas uang dan jam | Rp900.000 dan 12 jam, selama tiga bulan |
 | Ukuran utama | Permintaan contoh warna dari usaha dekorasi |
 | Lanjut bila | Minimal 12 permintaan dan 3 pesanan |
-| Hentikan bila | Kurang dari 4 permintaan pada minggu ketiga |
+| Hentikan bila | Kurang dari 4 permintaan pada akhir minggu keenam |
 | Jaga-jaga | Warna hanya ditawarkan yang bisa dibuat ulang |
 
 Menulis syarat lanjut dan berhenti **sebelum** mulai melindungi kamu dari dua godaan: memperpanjang karena sudah terlanjur keluar uang, dan membatalkan terlalu cepat karena minggu pertama sepi. Baris terakhir penting untuk Pelita Jaya. Takaran warna dipegang Pak Hasan, sehingga janji warna khusus tanpa persetujuannya adalah janji kosong.
@@ -427,7 +427,7 @@ Sasaran utama : pemilik toko di wilayah antar
 Janji inti    : jadwal antar jelas, isi per dus konsisten
 Inti          : kunjungan + sampel; WhatsApp pelanggan berizin
 Pendukung     : label dus; lembar spesifikasi
-Uji           : iklan ke jasa dekorasi, 6 minggu
+Uji           : iklan ke jasa dekorasi, 3 bulan
 Anggaran      : Rp3.000.000 dan 40 jam per bulan
 Penanda asal  : pertanyaan "tahu dari mana" + kata kunci balasan
 Batas balas   : satu hari kerja

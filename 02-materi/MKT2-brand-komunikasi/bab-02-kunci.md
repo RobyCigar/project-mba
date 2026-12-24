@@ -6,7 +6,7 @@
 
 **2.** Ia membatasi kreativitas agar tidak melahirkan klaim atau gambar yang tidak benar, mempercepat penolakan usulan yang salah arah, dan memberi karyawan batas yang jelas.
 
-**3.** Kelebihan: langsung dipahami; mudah dicari atau diingat bidangnya. Kelemahan: sulit dibedakan dari pesaing; sulit dilindungi; bisa membatasi perluasan bidang. Dua dari masing-masing sudah cukup.
+**3.** Kelebihan: langsung dipahami; hemat penjelasan. Kelemahan: sulit dibedakan dari pesaing; sulit dilindungi; bisa membatasi perluasan bidang. Dua dari masing-masing sudah cukup.
 
 **4.** Agar bobot tidak disesuaikan setelah melihat hasil untuk membenarkan favorit. Bobot mencerminkan apa yang penting bagi usaha, bukan calon mana yang disukai.
 

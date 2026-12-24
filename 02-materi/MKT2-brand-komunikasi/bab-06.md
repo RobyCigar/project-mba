@@ -150,7 +150,7 @@ Dina punya 16 jam sebulan untuk konten.
 | Membalas dan mencatat | | 2 |
 | **Total** | | **16** |
 
-Rencana ini tidak menyisakan ruang. Satu anak sakit atau satu pesanan mendadak membuatnya meleset. Lebih aman merencanakan sekitar 80% dari jam yang tersedia, di sini 0,8 x 16 = 12,8 jam, lalu memakai sisanya untuk cadangan. Dina mengurangi satu video pada bulan pertama sehingga rencananya 13 jam.
+Rencana ini tidak menyisakan ruang. Satu anak sakit atau satu pesanan mendadak membuatnya meleset. Lebih aman merencanakan sekitar 80% dari jam yang tersedia, di sini 0,8 x 16 = 12,8 jam, lalu memakai sisanya untuk cadangan. Dina mengurangi satu video pada bulan pertama sehingga rencananya 13 jam, mendekati angka itu.
 
 ### Irama terbit
 

@@ -377,7 +377,7 @@ Perhatikan urutannya. Enam puluh hari pertama tidak ada iklan dan tidak ada desa
 
 ### Studio Kanvas dengan cara yang sama
 
-Studio Kanvas menemukan bahwa klien menyebut "cepat tanggap" untuk Raka tetapi "tidak tahu kabar proyek" untuk studio. Janji sementaranya: "Setiap Jumat kamu menerima status, termasuk yang belum selesai." Ukuran: jumlah Jumat yang dipenuhi per klien. Biayanya hanya waktu, sekitar 20 menit per klien per minggu. Untuk empat klien, itu 80 menit, atau sekitar lima setengah jam per bulan. Studio harus memutuskan apakah waktu itu sepadan, dan siapa yang menulis bila Sinta berhalangan.
+Studio Kanvas menemukan bahwa klien menyebut "cepat tanggap" untuk Raka tetapi "tidak tahu kabar proyek" untuk studio. Janji sementaranya: "Setiap Jumat kamu menerima status, termasuk yang belum selesai." Ukuran: jumlah Jumat yang dipenuhi per klien. Biayanya hanya waktu, sekitar 20 menit per klien per minggu. Untuk empat klien, itu 80 menit, atau 320 menit, sekitar 5,3 jam per bulan. Studio harus memutuskan apakah waktu itu sepadan, dan siapa yang menulis bila Sinta berhalangan.
 
 ```
 4 klien x 20 menit x 4 minggu = 320 menit, sekitar 5,3 jam per bulan

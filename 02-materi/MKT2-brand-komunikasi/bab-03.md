@@ -460,7 +460,7 @@ Dina menulis brief: kurangi retak di lapisan atas, hilangkan salah warna, biaya 
 
 ### Uji
 
-Masing-masing lima dus dikirim lewat rute yang sama pada hari yang sama. A kembali dengan 1 batang retak, B dengan 1 batang retak juga. Lima orang diminta mengambil "lilin merah" dari tumpukan campuran; semuanya benar dengan stiker baru. Karena hasil retaknya sama, pilihan ditentukan biaya dan waktu: A lebih murah dan lebih cepat.
+Masing-masing lima dus dikirim lewat rute yang sama pada hari yang sama. A kembali dengan 1 batang retak, B dengan 1 batang retak juga. Lima orang diminta mengambil "lilin merah" dari tumpukan campuran; semuanya benar dengan stiker baru. Karena hasil retaknya sama, pilihan ditentukan biaya dan waktu: A lebih murah dan lebih cepat. Uji ini tidak menyertakan dus lama sebagai pembanding, jadi belum membuktikan bahwa sekat mengurangi retak. Bukti itu baru bisa dicari dari catatan sesudah dus baru beredar.
 
 ### Hitungan
 
@@ -471,7 +471,7 @@ Ganti dus bermasalah      : Rp20.000 per dus
 Penurunan minimum impas   : 140.000 / 20.000 = 7 dus per bulan
 ```
 
-Saat ini 24 dus bermasalah per bulan. Perubahan impas bila turun menjadi 17 atau kurang. Target Dina lebih ketat: di bawah 8.
+Saat ini 24 dus bermasalah per bulan (18 retak dan 6 salah warna). Tambahan biaya tertutup bila jumlahnya turun menjadi 17 atau kurang. Target Dina lebih ketat: di bawah 8.
 
 ### Keputusan dan tindak lanjut
 
