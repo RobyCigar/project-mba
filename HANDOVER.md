@@ -1,9 +1,9 @@
 # Serah terima pekerjaan (per 2026-12-24)
 
-Baca `SKILL.md` dulu (aturan proyek), lalu file ini. Branch kerja: `materi/ent2-lengkap`. `main` belum diubah.
+Baca `SKILL.md` dulu (aturan proyek), lalu file ini. Pekerjaan di branch `materi/ent2-lengkap` sudah digabung dan di-push ke `main`.
 
-## Sebelum push
-Aturan proyek: repo harus private (berisi konteks usaha keluarga). Per 2026-12-24 `github.com/robyCigar/project-mba` terbaca **publik**, sehingga branch kerja sengaja belum di-push. Cek visibilitasnya dulu.
+## Visibilitas repo
+Aturan proyek di `SKILL.md`: repo harus private. Per 2026-12-24 repo ini terbaca publik; pemilik tetap meminta push ke `main`. Jadikan private bila itu tidak disengaja.
 
 ## Status
 | Bagian | Status |
