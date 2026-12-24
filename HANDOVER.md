@@ -11,7 +11,8 @@ Pemilik memutuskan repo tetap publik (2026-12-24). Jangan menaruh resep, takaran
 | PRE, C01-C12, OPS, FAM1, AIM, ENT, FIN, TEC, MKT, HRO1, HRO2 | Lengkap dan di-commit |
 | HRO3 desain organisasi | Lengkap dan sudah direview |
 | CST1 pemecahan masalah | Lengkap dan sudah direview |
-| HRO4, CST2, CST3, CST4, CAP | Belum ditulis |
+| HRO4 budaya dan perubahan | Lengkap dan sudah direview |
+| CST2, CST3, CST4, CAP | Belum ditulis |
 
 ## Langkah berikutnya
 1. HRO3: review bab 1-4 dan 5-8 (`_build/brief-agen/review.md`). Sebagian file mungkin sudah diedit sebagian. Hitungan bab 1-2 belum dicek dengan Python. Ujiannya disusun dari judul subbab dan rangkuman saja.
