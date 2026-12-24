@@ -40,13 +40,12 @@ Buku Pabrik baru benar-benar lengkap setelah diisi dengan data dari pabrik (hasi
 
 ## Status per 2026-12-24
 
-**Lengkap (bab, kunci, ujian):** PRE1-PRE3 (5 bab), C01-C12, OPS1-OPS4, FAM1, AIM1-AIM4 (10 bab), ENT1 (8 bab).
+**Lengkap (bab, kunci, ujian):** PRE1-PRE3 (5 bab), C01-C12, OPS1-OPS4, FAM1, AIM1-AIM4 (10 bab), ENT1-ENT2 (8 bab).
 
 **Sebagian:**
 
 | Matkul | Ada | Kurang |
 |---|---|---|
-| ENT2 | bab 1-4 beserta kunci; bab 5 tanpa kunci | kunci bab 5, perpanjang bab 5 (baru sekitar 2.000 kata), bab 6-8 beserta kunci, ujian |
 | ENT3 | bab 5 (ada kunci), bab 7 (tanpa kunci) | periksa dan perpanjang bab 5 dan 7 (di bawah target), kunci bab 7, bab 1-4, 6, 8 beserta kunci, ujian |
 
 **Belum ditulis:** ENT4, FIN1-FIN4, MKT1-MKT4, TEC1-TEC4, HRO1-HRO4, CST1-CST4 (21 matkul, masing-masing 8 bab, kunci, ujian) dan buku panduan CAP.
@@ -88,4 +87,5 @@ Saat pembaca mengirim jawaban: nilai dengan kunci dan rubrik, tunjukkan langkah 
 - Fakta hukum, pajak, standar akuntansi, AI, media, kasus perusahaan nyata, dan judul bacaan lanjutan ditulis dari ingatan model.
 - Kunci C01 bab 1-10 sudah dicek silang (sebagian manual). Matkul lain hanya dicek penulisnya sendiri, dan tidak semua hitungan lewat Python.
 - Petunjuk keselamatan kebakaran di Buku Pabrik perlu dikonfirmasi ke supplier atau pemadam.
-- PDF ENT2 dan ENT3 di `pdf/` tertinggal dari file Markdown terbaru.
+- PDF ENT2 dan ENT3 di `pdf/` tertinggal dari file Markdown terbaru (ENT2 bab 5 ditulis ulang, bab 6-8 dan ujian baru; `wkhtmltopdf` belum ada di mesin yang menulisnya).
+- ENT2 bab 5-8, kunci, dan ujian belum dibaca ulang; hitungan utamanya dicek dengan Python, tidak semuanya.
